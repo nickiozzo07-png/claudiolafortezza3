@@ -13,26 +13,31 @@ function parseCookies(header) {
 }
 
 function renderMessage(status, payload, visibleText) {
-  // Visible text so a stuck/blocked popup is readable instead of blank white.
-  // Sends the result straight away rather than waiting for an acknowledgement
-  // from the opener (current Decap CMS never sends one, so waiting hangs
-  // forever) — resends a few times in case the opener's listener attaches a
-  // beat after this popup loads, then closes itself.
+  // TEMP DEBUG MODE: does not auto-close and prints window.opener status,
+  // so we can see exactly where this is failing instead of guessing.
   const message = `authorization:github:${status}:` + JSON.stringify(payload);
   return `<!doctype html><html><body style="font-family:sans-serif;padding:2rem;color:#1a2e35">
 <p>${visibleText}</p>
+<pre id="debug" style="background:#f4f7f8;padding:1rem;border-radius:8px;white-space:pre-wrap;word-break:break-all"></pre>
 <script>
 (function() {
+  var dbg = document.getElementById('debug');
+  function log(line) { dbg.textContent += line + '\\n'; }
+  log('window.opener presente: ' + (!!window.opener));
+  log('messaggio da inviare: ' + ${JSON.stringify(message)});
   function send() {
-    if (window.opener) window.opener.postMessage(${JSON.stringify(message)}, '*');
+    if (window.opener) {
+      window.opener.postMessage(${JSON.stringify(message)}, '*');
+      log('inviato alle ' + new Date().toLocaleTimeString());
+    }
   }
   send();
   var tries = 0;
   var iv = setInterval(function() {
     send();
     tries++;
-    if (tries > 10) { clearInterval(iv); window.close(); }
-  }, 300);
+    if (tries > 15) { clearInterval(iv); log('STOP tentativi, finestra NON chiusa (debug).'); }
+  }, 500);
 })();
 </script></body></html>`;
 }

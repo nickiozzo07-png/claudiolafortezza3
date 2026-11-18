@@ -1,0 +1,21 @@
+{
+  "activeProvider": "inbuonemani",
+  "providers": {
+    "inbuonemani": {
+      "enabled": true,
+      "label": "Prenota su InBuoneMani",
+      "url": "",
+      "mode": "link",
+      "placeholder": true,
+      "placeholderNote": "URL in attesa di conferma dal fornitore (chiamata prevista 16/11)."
+    },
+    "miodottore": {
+      "enabled": false,
+      "label": "Prenota su MioDottore",
+      "url": "",
+      "mode": "link",
+      "placeholder": true,
+      "placeholderNote": "Provider non ancora attivato."
+    }
+  }
+}

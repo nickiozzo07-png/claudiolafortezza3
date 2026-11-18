@@ -1,0 +1,189 @@
+# Decap CMS configuration — Studio Lafortezza.
+# The consultant edits content here; every "Save" commits straight to the
+# `main` branch, build.js regenerates index.html on the next Vercel deploy,
+# and the site updates automatically within ~1 minute.
+backend:
+  name: github
+  repo: nickiozzo07-png/claudiolafortezza3
+  branch: main
+  # Must be the site's own production domain (where /api/auth and
+  # /api/callback are deployed) — update if the domain changes.
+  base_url: https://studiolafortezza.it
+  auth_endpoint: api/auth
+
+publish_mode: simple
+media_folder: "images"
+public_folder: "/images"
+
+collections:
+  - name: "contenuti"
+    label: "Contenuti del sito"
+    files:
+      - name: "site"
+        label: "Testi, servizi e listino"
+        file: "content/site.json"
+        fields:
+          - label: "Logo dello studio"
+            name: "brand"
+            widget: object
+            fields:
+              - { label: "Logo (usato in alto e nel footer)", name: logo, widget: image }
+
+          - label: "Sezione iniziale (Hero)"
+            name: "hero"
+            widget: object
+            fields:
+              - { label: "Foto di sfondo", name: bg_image, widget: image }
+              - { label: "Etichetta sopra il titolo", name: eyebrow, widget: string }
+              - { label: "Titolo — prima riga", name: title_line1, widget: string }
+              - { label: "Titolo — seconda riga (evidenziata)", name: title_line2, widget: string }
+              - { label: "Sottotitolo", name: subtitle, widget: text }
+              - label: "Punti elenco"
+                name: bullets
+                widget: list
+                fields:
+                  - { label: "Testo", name: text, widget: string }
+                  - { label: "Evidenziato con stella (★)", name: star, widget: boolean, default: false }
+              - { label: "Badge di fiducia (es. Albo FNOFI n.1130)", name: trust_badges, widget: list, field: { label: Badge, name: item, widget: string } }
+
+          - label: "Problemi trattati"
+            name: "problemi"
+            widget: object
+            fields:
+              - { label: "Etichetta sezione", name: eyebrow, widget: string }
+              - { label: "Titolo (HTML semplice, <em> per evidenziare)", name: title_html, widget: string }
+              - { label: "Testo introduttivo", name: lead, widget: text }
+              - label: "Elenco problemi"
+                name: items
+                widget: list
+                summary: "{{fields.grid_label}}"
+                fields:
+                  - { label: "Chiave interna (non modificare se non necessario, no spazi/accenti)", name: key, widget: string }
+                  - { label: "Etichetta nella griglia", name: grid_label, widget: string }
+                  - { label: "Titolo nel popup", name: title, widget: string }
+                  - { label: "Descrizione nel popup", name: desc, widget: text }
+                  - { label: "Sintomi tipici", name: sintomi, widget: list, field: { label: Sintomo, name: item, widget: string } }
+
+          - label: "Messaggio di passaggio (Bridge)"
+            name: "bridge"
+            widget: object
+            fields:
+              - { label: "Titolo", name: title, widget: string }
+              - { label: "Testo", name: text, widget: text }
+
+          - label: "Cosa facciamo (Servizi)"
+            name: "servizi"
+            widget: object
+            fields:
+              - { label: "Etichetta sezione", name: eyebrow, widget: string }
+              - { label: "Titolo (HTML semplice, <em> per evidenziare)", name: title_html, widget: string }
+              - { label: "Testo introduttivo", name: lead, widget: text }
+              - label: "Schede servizio"
+                name: cards
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Icona (SVG) — non modificare a mano se non si conosce SVG", name: icon_svg, widget: string }
+                  - { label: "Titolo", name: title, widget: string }
+                  - { label: "Descrizione", name: desc, widget: text }
+                  - { label: "Link di approfondimento", name: link, widget: string }
+                  - { label: "Testo del link", name: link_text, widget: string }
+
+          - label: "Tecnologie e metodiche"
+            name: "tecnologie"
+            widget: object
+            fields:
+              - { label: "Etichetta sezione", name: eyebrow, widget: string }
+              - { label: "Titolo (HTML semplice, <em> per evidenziare)", name: title_html, widget: string }
+              - { label: "Testo introduttivo", name: lead, widget: text }
+              - label: "Schede"
+                name: cards
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Numero (es. 01)", name: num, widget: string }
+                  - { label: "Titolo", name: title, widget: string }
+                  - { label: "Descrizione", name: desc, widget: text }
+
+          - label: "Come lavoriamo (Metodo)"
+            name: "metodo"
+            widget: object
+            fields:
+              - { label: "Etichetta sezione", name: eyebrow, widget: string }
+              - { label: "Titolo (HTML semplice, <em> per evidenziare)", name: title_html, widget: string }
+              - { label: "Testo introduttivo", name: lead, widget: text }
+              - label: "Fasi"
+                name: fasi
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Numero (es. 01)", name: num, widget: string }
+                  - { label: "Titolo", name: title, widget: string }
+                  - { label: "Descrizione", name: desc, widget: text }
+
+          - label: "Chi siamo"
+            name: "chi_siamo"
+            widget: object
+            fields:
+              - { label: "Foto del team", name: image, widget: image }
+              - { label: "Didascalia sotto la foto", name: caption, widget: string }
+              - { label: "Etichetta sezione", name: eyebrow, widget: string }
+              - { label: "Titolo (HTML semplice, <em> per evidenziare)", name: title_html, widget: string }
+              - { label: "Testo introduttivo", name: intro, widget: text }
+              - { label: "Credenziali / punti di forza", name: credentials, widget: list, field: { label: Punto, name: item, widget: string } }
+
+          - label: "Listino prezzi"
+            name: "prezzi"
+            widget: object
+            fields:
+              - { label: "Etichetta sezione", name: eyebrow, widget: string }
+              - { label: "Titolo (HTML semplice, <em> per evidenziare)", name: title_html, widget: string }
+              - { label: "Testo introduttivo", name: lead, widget: text }
+              - label: "Colonne del listino"
+                name: columns
+                widget: list
+                fields:
+                  - label: "Gruppi di voci"
+                    name: groups
+                    widget: list
+                    summary: "{{fields.heading}}"
+                    fields:
+                      - { label: "Titolo gruppo", name: heading, widget: string }
+                      - label: "Voci"
+                        name: rows
+                        widget: list
+                        summary: "{{fields.name}} — {{fields.value}}"
+                        fields:
+                          - { label: "Nome prestazione", name: name, widget: string }
+                          - { label: "Prezzo (es. 70€ oppure 19€/lez.)", name: value, widget: string }
+                          - { label: "Nota (opzionale, es. max 5 persone)", name: note, widget: string, required: false }
+
+      - name: "booking"
+        label: "Prenotazioni online"
+        file: "content/booking-config.json"
+        fields:
+          - { label: "Provider attivo", name: activeProvider, widget: select, options: ["inbuonemani", "miodottore"], hint: "Quale provider mostrare nel blocco Prenota del sito." }
+          - label: "Provider disponibili"
+            name: providers
+            widget: object
+            fields:
+              - label: "InBuoneMani"
+                name: inbuonemani
+                widget: object
+                fields:
+                  - { label: "Attivo", name: enabled, widget: boolean }
+                  - { label: "Testo del pulsante", name: label, widget: string }
+                  - { label: "URL di prenotazione", name: url, widget: string, required: false, hint: "Lasciare vuoto finché non arriva da InBuoneMani: il sito mostra automaticamente un avviso provvisorio." }
+                  - { label: "Modalità", name: mode, widget: select, options: ["link", "embed"], hint: "'embed' va attivato solo dopo verifica GDPR col fornitore." }
+                  - { label: "È ancora un segnaposto?", name: placeholder, widget: boolean }
+                  - { label: "Nota provvisoria mostrata al posto del pulsante", name: placeholderNote, widget: string, required: false }
+              - label: "MioDottore"
+                name: miodottore
+                widget: object
+                fields:
+                  - { label: "Attivo", name: enabled, widget: boolean }
+                  - { label: "Testo del pulsante", name: label, widget: string }
+                  - { label: "URL di prenotazione", name: url, widget: string, required: false }
+                  - { label: "Modalità", name: mode, widget: select, options: ["link", "embed"] }
+                  - { label: "È ancora un segnaposto?", name: placeholder, widget: boolean }
+                  - { label: "Nota provvisoria mostrata al posto del pulsante", name: placeholderNote, widget: string, required: false }

@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Fisioterapia e Osteopatia Corvetto Milano | Studio Lafortezza</title>
+<meta name="description" content="Studio Lafortezza — Centro di Medicina e Benessere. Via Domenico Veneziano 4, Milano (M3 Corvetto). Fisioterapia, osteopatia, Tecar, onde d'urto, Pancafit, podologia, nutrizione. Dott. Claudio Lafortezza, Albo FNOFI 1130. Tel 377 080 7072."/>
+<link rel="canonical" href="https://studiolafortezza.it/"/>
+<meta name="msvalidate.01" content="5296C36B809E6334156D04B3554A35AA"/>
+<meta name="robots" content="index,follow,max-image-preview:large"/>
+<meta name="geo.region" content="IT-MI"/>
+<meta name="geo.placename" content="Milano"/>
+<meta name="geo.position" content="45.4431469;9.2251924"/>
+<meta name="ICBM" content="45.4431469, 9.2251924"/>
+<meta property="og:type" content="website"/>
+<meta property="og:locale" content="it_IT"/>
+<meta property="og:site_name" content="Studio Lafortezza"/>
+<meta property="og:title" content="Studio Lafortezza — Fisioterapia, Osteopatia, Tecar, Onde d'urto a Corvetto Milano"/>
+<meta property="og:description" content="Centro di Medicina e Benessere a Milano Corvetto. Fisioterapia, osteopatia, onde d'urto, Pancafit, podologia, nutrizione. Prenota su WhatsApp: 377 080 7072."/>
+<meta property="og:url" content="https://studiolafortezza.it/"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Studio Lafortezza — Fisioterapia e Osteopatia Milano Corvetto"/>
+<meta name="twitter:description" content="Centro di Medicina e Benessere a Milano Corvetto. Trattamenti personalizzati. Prenota su WhatsApp."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --teal:#016A7D;--teal-lt:#3489CE;--teal-dk:#003B44;
+  --gray:#F4F7F8;--white:#fff;--text:#1a2e35;
+  --muted:#5a7a82;--border:#d4e4e7;
+  --font:'Plus Jakarta Sans',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--text);font-family:var(--font);font-size:16px;line-height:1.6;overflow-x:hidden}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:10px 5vw;background:rgba(0,20,28,.5);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);transition:background .3s,backdrop-filter .3s,border-color .3s}
+nav.scrolled{background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom-color:var(--border)}
+.nav-logo img{height:56px;width:auto;transition:filter .3s}
+nav.scrolled .nav-logo img{filter:none}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,.9);text-decoration:none;font-size:.88rem;font-weight:500;transition:color .2s}
+nav.scrolled .nav-links a{color:var(--muted)}
+.nav-links a:hover,.nav-links a:focus{color:var(--white)}
+nav.scrolled .nav-links a:hover{color:var(--teal)}
+.nav-actions{display:flex;gap:.7rem;align-items:center}
+.btn-prenota{background:transparent;color:rgba(255,255,255,.9);border:1.5px solid rgba(255,255,255,.5);border-radius:50px;padding:7px 16px;font-size:.84rem;font-weight:600;text-decoration:none;transition:.2s}
+nav.scrolled .btn-prenota{color:var(--teal);border-color:var(--teal)}
+.btn-prenota:hover{background:rgba(255,255,255,.15)}
+nav.scrolled .btn-prenota:hover{background:var(--teal);color:var(--white)}
+.btn-wa-nav{background:var(--teal);color:var(--white);border:none;border-radius:50px;padding:8px 16px;font-size:.84rem;font-weight:600;text-decoration:none;display:flex;align-items:center;gap:5px;transition:.2s}
+.btn-wa-nav:hover{background:var(--teal-dk)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:22px;height:2px;background:var(--white);border-radius:2px;transition:.3s}
+nav.scrolled .hamburger span{background:var(--text)}
+
+/* MOBILE MENU */
+.mobile-menu{display:none;position:fixed;inset:0;z-index:99;background:var(--white);flex-direction:column;align-items:center;justify-content:center;gap:2rem}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-size:1.8rem;font-weight:800;color:var(--text);text-decoration:none}
+.mobile-menu a:hover{color:var(--teal)}
+.mobile-close{position:absolute;top:20px;right:5vw;background:none;border:none;font-size:1.8rem;cursor:pointer;color:var(--text)}
+
+/* COOKIE BANNER */
+#cb{position:fixed;bottom:0;left:0;right:0;z-index:9999;background:var(--teal-dk);color:var(--white);padding:1rem 5vw;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);box-shadow:0 -4px 20px rgba(0,0,0,.2);transform:translateY(0);transition:transform .3s}
+#cb.hidden{transform:translateY(110%)}
+.cb-text{font-size:.8rem;color:rgba(255,255,255,.8);line-height:1.5;flex:1;min-width:200px}
+.cb-text a{color:#5ecfe0}
+.cb-actions{display:flex;gap:.6rem;flex-shrink:0}
+.cb-a{background:var(--teal-lt);color:var(--white);border:none;border-radius:50px;padding:8px 18px;font-size:.8rem;font-weight:700;cursor:pointer;font-family:var(--font)}
+.cb-d{background:transparent;color:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.3);border-radius:50px;padding:7px 14px;font-size:.8rem;font-weight:600;cursor:pointer;font-family:var(--font)}
+
+/* HERO */
+#hero{min-height:100vh;position:relative;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background-image:url('{{{hero.bg_image}}}');background-size:cover;background-position:60% top;background-repeat:no-repeat}
+@media(max-width:600px){.hero-bg{background-position:72% top}}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(105deg,rgba(0,25,35,.9) 0%,rgba(0,55,65,.72) 48%,rgba(1,106,125,.2) 100%)}
+.hero-content{position:relative;z-index:2;padding:130px 5vw 80px;max-width:700px}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:50px;padding:5px 14px;font-size:.72rem;font-weight:600;color:rgba(255,255,255,.9);text-transform:uppercase;letter-spacing:.12em;margin-bottom:1.2rem}
+.hero-eyebrow::before{content:'';display:block;width:6px;height:6px;border-radius:50%;background:#5ecfe0}
+h1{font-size:clamp(2.3rem,5.5vw,4rem);font-weight:800;line-height:1.04;color:var(--white);margin-bottom:1rem}
+h1 em{color:#5ecfe0;font-style:normal}
+.hero-sub{font-size:.95rem;color:rgba(255,255,255,.75);max-width:520px;line-height:1.75;margin-bottom:1.2rem}
+.hero-bullets{display:flex;flex-direction:column;gap:.3rem;margin-bottom:1.8rem}
+.hero-bullet{display:flex;align-items:center;gap:8px;font-size:.86rem;color:rgba(255,255,255,.85);font-weight:500}
+.hero-bullet::before{content:'·';color:#5ecfe0;font-size:1.8rem;line-height:.8}
+.hero-bullet.star{color:#fbbf24;font-weight:600}
+.hero-bullet.star::before{content:'★';font-size:1rem;line-height:1;color:#fbbf24}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.btn-hero{background:var(--teal);color:var(--white);border:none;border-radius:50px;padding:13px 26px;font-size:.93rem;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:7px;transition:.2s}
+.btn-hero:hover{background:#018fa8;transform:translateY(-2px)}
+.btn-hero-sec{color:rgba(255,255,255,.8);text-decoration:none;font-size:.87rem;font-weight:500;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:2px}
+.hero-trust{display:flex;flex-wrap:wrap;gap:.5rem}
+.trust-badge{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:50px;padding:4px 12px;font-size:.72rem;color:rgba(255,255,255,.8);font-weight:500}
+
+/* SECTIONS */
+section{padding:76px 5vw}
+.sec-eyebrow{font-size:.7rem;font-weight:700;letter-spacing:.18em;color:var(--teal);text-transform:uppercase;margin-bottom:.7rem}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;line-height:1.1;color:var(--text);margin-bottom:.8rem}
+h2 em{color:var(--teal);font-style:normal}
+.sec-lead{color:var(--muted);font-size:.95rem;max-width:540px;margin-bottom:2.8rem}
+
+/* BRIDGE */
+.bridge{background:var(--teal-dk);color:var(--white);padding:2.5rem 5vw;text-align:center}
+.bridge-title{font-size:1.25rem;font-weight:800;color:#5ecfe0;margin-bottom:.8rem}
+.bridge p{font-size:.97rem;color:rgba(255,255,255,.82);max-width:680px;margin:0 auto 1.4rem;line-height:1.75}
+.bridge-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn-bridge-wa{background:var(--teal);color:var(--white);border:none;border-radius:50px;padding:12px 24px;font-size:.9rem;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:6px;transition:.2s}
+.btn-bridge-wa:hover{background:#018fa8}
+.btn-bridge-sec{color:rgba(255,255,255,.7);text-decoration:none;font-size:.88rem;font-weight:500;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:2px}
+
+/* PROBLEMI */
+#problemi{background:var(--gray)}
+.prob-grid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--border);border-radius:14px;overflow:hidden;background:var(--white)}
+.prob-item{padding:1rem 1.2rem;border-bottom:1px solid var(--border);border-right:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;cursor:pointer;transition:background .2s;color:var(--text)}
+.prob-item:hover{background:rgba(1,106,125,.04)}
+.prob-item:nth-child(3n){border-right:none}
+.prob-item span{font-size:.87rem;font-weight:500}
+.prob-item::after{content:'→';color:var(--teal);flex-shrink:0;margin-left:.4rem}
+.prob-wa{color:var(--teal);text-decoration:none;font-size:.87rem;font-weight:600;margin-top:1.3rem;display:inline-block}
+
+/* MODAL */
+.modal-overlay{display:none;position:fixed;inset:0;z-index:200;background:rgba(0,59,68,.5);backdrop-filter:blur(4px);align-items:center;justify-content:center;padding:1rem}
+.modal-overlay.open{display:flex}
+.modal{background:var(--white);border-radius:20px;max-width:540px;width:100%;padding:2.2rem;position:relative;max-height:90vh;overflow-y:auto}
+.modal-close{position:absolute;top:14px;right:14px;background:var(--gray);border:none;border-radius:50%;width:28px;height:28px;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.modal-eyebrow{font-size:.68rem;font-weight:700;letter-spacing:.15em;color:var(--teal);text-transform:uppercase;margin-bottom:.5rem}
+.modal h3{font-size:1.4rem;margin-bottom:.8rem;color:var(--text);font-weight:700}
+.modal p{color:var(--muted);font-size:.92rem;line-height:1.7;margin-bottom:1rem}
+.sint-label{font-size:.68rem;font-weight:700;letter-spacing:.12em;color:var(--teal);text-transform:uppercase;margin-bottom:.5rem}
+.sint-list{list-style:none;margin-bottom:1.4rem}
+.sint-list li{display:flex;align-items:center;gap:8px;font-size:.87rem;color:var(--text);padding:.25rem 0;border-bottom:1px solid var(--gray)}
+.sint-list li::before{content:'●';color:var(--teal);font-size:.32rem;flex-shrink:0}
+.btn-modal{display:inline-flex;align-items:center;gap:6px;background:var(--teal);color:var(--white);border:none;border-radius:50px;padding:11px 20px;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer;transition:.2s}
+.btn-modal:hover{background:var(--teal-dk)}
+
+/* TRATTAMENTI */
+.tratt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.tratt-card{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:1.6rem;transition:border-color .2s,transform .2s}
+.tratt-card:hover{border-color:var(--teal);transform:translateY(-3px)}
+.tratt-icon{width:42px;height:42px;border-radius:10px;background:rgba(1,106,125,.1);display:flex;align-items:center;justify-content:center;margin-bottom:.9rem;color:var(--teal);padding:9px}
+.tratt-card h3{font-size:1.05rem;color:var(--text);margin-bottom:.35rem;font-weight:700}
+.tratt-card p{color:var(--muted);font-size:.84rem;line-height:1.6;margin-bottom:.85rem}
+.tratt-link{color:var(--teal);text-decoration:none;font-size:.82rem;font-weight:600;display:inline-flex;align-items:center;gap:4px;transition:gap .2s}
+.tratt-link:hover{gap:8px}
+
+/* TECNOLOGIE */
+#tecnologie{background:var(--teal-dk);color:var(--white)}
+#tecnologie .sec-eyebrow{color:rgba(94,207,224,.9)}
+#tecnologie h2{color:var(--white)}
+#tecnologie h2 em{color:#5ecfe0}
+#tecnologie .sec-lead{color:rgba(255,255,255,.55)}
+.tec-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.08);border-radius:12px;overflow:hidden}
+.tec-card{background:var(--teal-dk);padding:1.8rem 1.4rem;transition:background .2s}
+.tec-card:hover{background:rgba(1,106,125,.45)}
+.tec-num{font-size:2.2rem;font-weight:800;color:rgba(255,255,255,.1);line-height:1;margin-bottom:.6rem}
+.tec-card h3{font-size:1rem;color:var(--white);margin-bottom:.35rem;font-weight:700}
+.tec-card p{color:rgba(255,255,255,.5);font-size:.82rem;line-height:1.6}
+
+/* METODO */
+#metodo{background:var(--gray)}
+.fasi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.fase{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:1.7rem;position:relative}
+.fase-n{font-size:3.5rem;font-weight:800;color:rgba(1,106,125,.09);line-height:1;position:absolute;top:.9rem;right:1.3rem}
+.fase h3{font-size:1.2rem;color:var(--text);margin-bottom:.35rem;font-weight:700}
+.fase p{color:var(--muted);font-size:.86rem;line-height:1.65}
+
+/* CHI SIAMO */
+#chi-siamo{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center;padding:76px 5vw;background:var(--white)}
+.chi-img img{width:100%;border-radius:16px;box-shadow:0 10px 35px rgba(1,106,125,.1)}
+.chi-img p{margin-top:.6rem;font-size:.78rem;color:var(--muted);text-align:center}
+.chi-content h2{margin-bottom:.8rem}
+.chi-content > p{color:var(--muted);font-size:.92rem;line-height:1.75;margin-bottom:1.4rem}
+.cred-list{display:flex;flex-direction:column;gap:.5rem}
+.cred-item{display:flex;align-items:center;gap:10px;padding:.6rem 1rem;background:var(--gray);border-radius:8px;font-size:.85rem;color:var(--text);font-weight:500}
+.cred-icon{color:var(--teal);font-weight:700;flex-shrink:0}
+
+/* PREZZI */
+#prezzi{background:var(--gray)}
+.prezzi-wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.pz-col h3{font-size:.67rem;font-weight:700;letter-spacing:.15em;color:var(--teal);text-transform:uppercase;margin-bottom:.85rem;padding-bottom:.65rem;border-bottom:2px solid var(--teal)}
+.pz-divider{height:1.4rem}
+.pz-row{display:flex;justify-content:space-between;padding:.58rem 0;border-bottom:1px solid var(--border);font-size:.86rem}
+.pz-row:last-child{border-bottom:none}
+.pz-name{color:var(--text)}
+.pz-val{color:var(--teal);font-weight:700}
+.pz-note{font-size:.72rem;color:var(--muted);margin-top:.15rem}
+
+/* PRENOTA */
+#prenota{padding:76px 5vw;background:var(--white)}
+.prenota-wrap{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
+.prenota-left h2{margin-bottom:.8rem}
+.prenota-left > p{color:var(--muted);margin-bottom:1.8rem;font-size:.92rem}
+.contact-list{display:flex;flex-direction:column;gap:.7rem}
+.ci{display:flex;align-items:center;gap:11px;padding:12px 14px;background:var(--gray);border-radius:10px;text-decoration:none;color:var(--text);font-weight:500;font-size:.87rem;transition:background .2s}
+.ci:hover{background:var(--border)}
+.ci-icon{width:32px;height:32px;border-radius:8px;background:rgba(1,106,125,.1);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--teal)}
+.ci-main{font-weight:700;color:var(--teal)}
+.ci-sub{font-size:.74rem;color:var(--muted)}
+
+/* BOOKING BLOCK (modular — provider set in content/booking-config.json) */
+.booking-block{margin-top:1.1rem}
+.booking-btn{display:inline-flex;align-items:center;gap:8px;background:var(--teal);color:var(--white);border:none;border-radius:50px;padding:13px 24px;font-size:.92rem;font-weight:700;text-decoration:none;transition:.2s}
+.booking-btn:hover{background:var(--teal-dk)}
+.booking-btn[aria-disabled="true"]{background:var(--border);color:var(--muted);cursor:not-allowed}
+.booking-note{font-size:.76rem;color:var(--muted);margin-top:.5rem;max-width:380px}
+.booking-consent{background:var(--gray);border:1px solid var(--border);border-radius:12px;padding:1rem 1.2rem;font-size:.86rem;color:var(--text);max-width:420px}
+.booking-consent button{margin-top:.6rem;background:var(--teal);color:var(--white);border:none;border-radius:50px;padding:8px 18px;font-size:.82rem;font-weight:600;cursor:pointer;font-family:var(--font)}
+.booking-embed{border:1px solid var(--border);border-radius:16px;overflow:hidden;max-width:420px}
+.booking-embed iframe{width:100%;height:600px;border:none;display:block}
+.form-box{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:2rem}
+.form-box h3{font-size:1.3rem;margin-bottom:1.3rem;color:var(--text);font-weight:700}
+.fg{margin-bottom:.9rem}
+.fg label{display:block;font-size:.73rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:.3rem}
+.fg input,.fg textarea,.fg select{width:100%;background:var(--gray);border:1.5px solid var(--border);border-radius:8px;padding:9px 12px;color:var(--text);font-family:var(--font);font-size:.92rem;outline:none;transition:border-color .2s}
+.fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--teal)}
+.fg textarea{resize:vertical;min-height:80px}
+.fg-row{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
+.btn-form{width:100%;background:var(--teal);color:var(--white);border:none;border-radius:50px;padding:12px;font-size:.95rem;font-weight:600;cursor:pointer;transition:.2s;font-family:var(--font)}
+.btn-form:hover{background:var(--teal-dk)}
+
+/* DOVE SIAMO */
+#dove-siamo{background:var(--gray)}
+.dove-top{margin-bottom:2.4rem}
+.dove-top h2{margin-bottom:.4rem}
+.dove-rag{color:var(--muted);font-size:.92rem;margin-bottom:1.3rem}
+.dove-links{display:flex;gap:1rem;flex-wrap:wrap}
+.dove-link{color:var(--teal);text-decoration:none;font-size:.88rem;font-weight:600;border-bottom:1.5px solid var(--teal);padding-bottom:2px;transition:opacity .2s}
+.dove-link:hover{opacity:.7}
+.dove-main{display:grid;grid-template-columns:1fr 1fr;gap:2.8rem;align-items:start}
+.dove-map{border-radius:16px;overflow:hidden;border:1px solid var(--border);box-shadow:0 4px 16px rgba(0,0,0,.06);height:380px}
+.dove-map iframe{width:100%;height:100%;border:none;display:block}
+.dove-details{display:flex;flex-direction:column;gap:1.2rem}
+.dove-item{display:flex;flex-direction:column;gap:.18rem;padding-bottom:1.1rem;border-bottom:1px solid var(--border)}
+.dove-item:last-child{border-bottom:none;padding-bottom:0}
+.dove-label{font-size:.67rem;font-weight:700;letter-spacing:.15em;color:var(--teal);text-transform:uppercase}
+.dove-val{font-size:.93rem;color:var(--text);font-weight:500}
+.dove-val a{color:var(--text);text-decoration:none}
+.dove-val a:hover{color:var(--teal)}
+
+/* RECENSIONI */
+#recensioni{background:var(--white)}
+.rec-header{display:flex;align-items:center;gap:1.2rem;margin-bottom:2.3rem;flex-wrap:wrap}
+.rec-g-title{font-size:1.3rem;font-weight:800;color:var(--text)}
+.rec-stars-row{display:flex;align-items:center;gap:.5rem}
+.stars{color:#f59e0b;font-size:1.1rem;letter-spacing:1px}
+.rec-score{font-size:.87rem;font-weight:600;color:var(--muted)}
+.rec-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-bottom:1.6rem}
+.rec-card{background:var(--gray);border-radius:14px;padding:1.3rem}
+.rec-meta{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:.35rem}
+.rec-name{font-weight:700;font-size:.9rem}
+.rec-date{font-size:.72rem;color:var(--muted)}
+.rec-card-stars{color:#f59e0b;font-size:.82rem;margin-bottom:.65rem}
+.rec-text{font-size:.83rem;color:var(--muted);line-height:1.6}
+.rec-cta{color:var(--teal);text-decoration:none;font-size:.87rem;font-weight:600;border-bottom:1.5px solid var(--teal);padding-bottom:2px}
+
+/* FOOTER */
+footer{padding:2.5rem 5vw;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem}
+.footer-logo img{height:56px;width:auto}
+.footer-info{color:var(--muted);font-size:.77rem;text-align:center}
+.footer-links{display:flex;gap:1.3rem;list-style:none;flex-wrap:wrap}
+.footer-links a{color:var(--muted);text-decoration:none;font-size:.77rem;transition:color .2s}
+.footer-links a:hover{color:var(--teal)}
+
+/* FLOAT WA */
+.float-wa{position:fixed;bottom:24px;right:20px;z-index:200;width:52px;height:52px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(0,0,0,.22);text-decoration:none;transition:transform .2s}
+.float-wa:hover{transform:scale(1.08)}
+.float-wa svg{width:26px;height:26px;fill:white}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero-content{padding:110px 5vw 70px}
+  .tratt-grid{grid-template-columns:repeat(2,1fr)}
+  .tec-grid{grid-template-columns:repeat(2,1fr)}
+  .fasi-grid{grid-template-columns:1fr}
+  #chi-siamo{grid-template-columns:1fr}
+  .prenota-wrap{grid-template-columns:1fr}
+  .dove-main{grid-template-columns:1fr}
+  .rec-grid{grid-template-columns:repeat(2,1fr)}
+  .prob-grid{grid-template-columns:1fr 1fr}
+  .prezzi-wrap{grid-template-columns:1fr}
+  footer{flex-direction:column;text-align:center}
+}
+@media(max-width:600px){
+  .nav-links,.btn-prenota,.btn-wa-nav{display:none}
+  .hamburger{display:flex}
+  .tratt-grid,.tec-grid,.prob-grid,.rec-grid{grid-template-columns:1fr}
+  .fg-row{grid-template-columns:1fr}
+  h1{font-size:2.2rem}
+  .hero-content{padding:100px 5vw 60px}
+}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.fu{opacity:0;animation:fadeUp .6s ease forwards}
+.fu:nth-child(1){animation-delay:.1s}
+.fu:nth-child(2){animation-delay:.28s}
+.fu:nth-child(3){animation-delay:.46s}
+.fu:nth-child(4){animation-delay:.64s}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["MedicalClinic","LocalBusiness"],
+      "@id": "https://studiolafortezza.it/#clinic",
+      "name": "Studio Lafortezza — Centro di Medicina e Benessere",
+      "alternateName": "Studio Lafortezza",
+      "url": "https://studiolafortezza.it/",
+      "telephone": "+39-377-080-7072",
+      "email": "info@studiolafortezza.it",
+      "priceRange": "\u20ac\u20ac",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Via Domenico Veneziano 4",
+        "addressLocality": "Milano",
+        "addressRegion": "MI",
+        "postalCode": "20139",
+        "addressCountry": "IT"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 45.4431469,
+        "longitude": 9.2251924
+      },
+      "openingHoursSpecification": [
+        {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:30","closes":"19:30"}
+      ],
+      "areaServed": [
+        {"@type":"Place","name":"Corvetto"},
+        {"@type":"Place","name":"Rogoredo"},
+        {"@type":"Place","name":"Santa Giulia"},
+        {"@type":"Place","name":"Ripamonti"},
+        {"@type":"Place","name":"Corso Lodi"},
+        {"@type":"Place","name":"Brenta"},
+        {"@type":"AdministrativeArea","name":"Milano"}
+      ],
+      "medicalSpecialty": ["Physiotherapy","Osteopathy","Podiatric","DietNutrition"],
+      "availableService": [
+        {"@type":"MedicalTherapy","name":"Fisioterapia"},
+        {"@type":"MedicalTherapy","name":"Osteopatia"},
+        {"@type":"MedicalTherapy","name":"Tecarterapia Human Tecar"},
+        {"@type":"MedicalTherapy","name":"Onde d'urto"},
+        {"@type":"MedicalTherapy","name":"Pancafit Metodo Raggi"},
+        {"@type":"MedicalTherapy","name":"Podologia e plantari su misura"},
+        {"@type":"MedicalTherapy","name":"Nutrizione"},
+        {"@type":"MedicalTherapy","name":"Massoterapia e linfodrenaggio"},
+        {"@type":"ExerciseAction","name":"Pilates"}
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "84",
+        "bestRating": "5"
+      },
+      "review": [
+        {"@type":"Review","author":{"@type":"Person","name":"Elisa Indelicato"},"reviewRating":{"@type":"Rating","ratingValue":"5"},"reviewBody":"Mi sono rivolta a Claudio per un forte mal di schiena. Grazie alla sua preparazione e al programma condiviso sto risolvendo i miei problemi."},
+        {"@type":"Review","author":{"@type":"Person","name":"Riccardo Caniglia"},"reviewRating":{"@type":"Rating","ratingValue":"5"},"reviewBody":"Grande scoperta!! Ho fatto presso di loro il recupero post intervento a menisco e crociato anteriore, grandissima professionalit\u00e0, competenza e gentilezza. Consigliatissimo!!"},
+        {"@type":"Review","author":{"@type":"Person","name":"Egidio Stefani"},"reviewRating":{"@type":"Rating","ratingValue":"5"},"reviewBody":"Un Centro di eccellenza, molto attrezzato. Claudio attento, competente e gentilissimo. Mi ha aiutato a risolvere una infiammazione del tendine d'Achille."},
+        {"@type":"Review","author":{"@type":"Person","name":"Pietro Cerutti"},"reviewRating":{"@type":"Rating","ratingValue":"5"},"reviewBody":"Il dott. Lafortezza \u00e8 un professionista molto competente nel suo mestiere, molto cordiale e disponibile. Ha guarito i miei dolori in maniera definitiva."}
+      ],
+      "sameAs": [
+        "https://www.claudiolafortezza.it/",
+        "https://www.miodottore.it/claudio-lafortezza/osteopata-fisioterapista-chinesiologo/milano"
+      ],
+      "employee": {"@id":"https://studiolafortezza.it/#dottore"}
+    },
+    {
+      "@type": "Physician",
+      "@id": "https://studiolafortezza.it/#dottore",
+      "name": "Dott. Claudio Lafortezza",
+      "jobTitle": "Fisioterapista, Osteopata, Chinesiologo",
+      "medicalSpecialty": "Physiotherapy",
+      "memberOf": [
+        {"@type":"Organization","name":"FNOFI — Albo Fisioterapisti N\u00b0 1130"},
+        {"@type":"Organization","name":"Registro Osteopati d'Italia"},
+        {"@type":"Organization","name":"Associazione Italiana Fisioterapisti (AIFI)"}
+      ],
+      "hasCredential": [
+        {"@type":"EducationalOccupationalCredential","name":"Laurea in Fisioterapia"},
+        {"@type":"EducationalOccupationalCredential","name":"Diploma di Osteopatia — Istituto di Osteopatia Superiore Milano"},
+        {"@type":"EducationalOccupationalCredential","name":"Laurea in Scienze Motorie"},
+        {"@type":"EducationalOccupationalCredential","name":"Diploma di Dissezione Anatomica — EFFAC Parigi"},
+        {"@type":"EducationalOccupationalCredential","name":"Provider Graston Technique"}
+      ],
+      "worksFor": {"@id":"https://studiolafortezza.it/#clinic"}
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://studiolafortezza.it/#website",
+      "url": "https://studiolafortezza.it/",
+      "name": "Studio Lafortezza",
+      "inLanguage": "it-IT",
+      "publisher": {"@id":"https://studiolafortezza.it/#clinic"}
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- COOKIE BANNER -->
+<div id="cb" role="dialog" aria-label="Informativa cookie">
+  <p class="cb-text">Questo sito usa cookie tecnici e servizi terzi (Google Fonts, Google Maps, WhatsApp/Meta). <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="cookie-policy.html">Cookie Policy</a></p>
+  <div class="cb-actions">
+    <button class="cb-a" onclick="cbA()">Accetta e continua</button>
+    <button class="cb-d" onclick="cbD()">Solo necessari</button>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a class="nav-logo" href="#hero"><img src="{{{brand.logo}}}" alt="Studio Lafortezza" width="621" height="212"/></a>
+  <ul class="nav-links">
+    <li><a href="#servizi">Servizi</a></li>
+    <li><a href="#chi-siamo">Chi siamo</a></li>
+    <li><a href="#prezzi">Prezzi</a></li>
+    <li><a href="#dove-siamo">Dove siamo</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a class="btn-prenota" href="#prenota">Prenota</a>
+    <a class="btn-wa-nav" href="https://wa.me/393770807072">WhatsApp &#8594;</a>
+    <button class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="toggleMenu()">&#10005;</button>
+  <a href="#servizi" onclick="toggleMenu()">Servizi</a>
+  <a href="#chi-siamo" onclick="toggleMenu()">Chi siamo</a>
+  <a href="#prezzi" onclick="toggleMenu()">Prezzi</a>
+  <a href="#dove-siamo" onclick="toggleMenu()">Dove siamo</a>
+  <a href="#prenota" onclick="toggleMenu()">Prenota</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow fu">{{hero.eyebrow}}</div>
+    <h1 class="fu">{{hero.title_line1}}<br><em>{{hero.title_line2}}</em></h1>
+    <p class="hero-sub fu">{{hero.subtitle}}</p>
+    <div class="hero-bullets fu">
+<!-- BEGIN:hero.bullets -->
+      <div class="hero-bullet{{#star}} star{{/star}}">{{text}}</div>
+<!-- END:hero.bullets -->
+    </div>
+    <div class="hero-actions">
+      <a class="btn-hero" href="#prenota">&#128172; Prenota</a>
+      <a class="btn-hero-sec" href="#servizi">Scopri i trattamenti &#8594;</a>
+    </div>
+    <div class="hero-trust">
+<!-- BEGIN:hero.trust_badges -->
+      <span class="trust-badge">{{.}}</span>
+<!-- END:hero.trust_badges -->
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEMI -->
+<section id="problemi">
+  <p class="sec-eyebrow">{{problemi.eyebrow}}</p>
+  <h2>{{{problemi.title_html}}}</h2>
+  <p class="sec-lead">{{problemi.lead}}</p>
+  <div class="prob-grid">
+<!-- BEGIN:problemi.items -->
+    <div class="prob-item" onclick="openModal('{{key}}')"><span>{{grid_label}}</span></div>
+<!-- END:problemi.items -->
+  </div>
+  <br/>
+  <a class="prob-wa" href="https://wa.me/393770807072">Scrivi su WhatsApp per una valutazione &#8594;</a>
+</section>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModalBg(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">&#10005;</button>
+    <p class="modal-eyebrow">Problemi trattati</p>
+    <h3 id="mTitle"></h3>
+    <p id="mDesc"></p>
+    <p class="sint-label">Sintomi tipici</p>
+    <ul class="sint-list" id="mSint"></ul>
+    <a class="btn-modal" href="#prenota" onclick="closeModal()">Prenota una valutazione &#8594;</a>
+  </div>
+</div>
+
+<!-- BRIDGE -->
+<div class="bridge">
+  <p class="bridge-title">{{bridge.title}}</p>
+  <p>{{bridge.text}}</p>
+  <div class="bridge-actions">
+    <a class="btn-bridge-wa" href="https://wa.me/393770807072">&#128172; Scrivi su WhatsApp</a>
+    <a class="btn-bridge-sec" href="#servizi">Scopri i trattamenti &#8594;</a>
+  </div>
+</div>
+
+<!-- COSA FACCIAMO -->
+<section id="servizi">
+  <p class="sec-eyebrow">{{servizi.eyebrow}}</p>
+  <h2>{{{servizi.title_html}}}</h2>
+  <p class="sec-lead">{{servizi.lead}}</p>
+  <div class="tratt-grid">
+<!-- BEGIN:servizi.cards -->
+    <div class="tratt-card"><div class="tratt-icon">{{{icon_svg}}}</div><h3>{{title}}</h3><p>{{desc}}</p><a class="tratt-link" href="{{link}}" target="_blank" rel="noopener">{{link_text}} &#8594;</a></div>
+<!-- END:servizi.cards -->
+  
+  </div>
+</section>
+
+<!-- TECNOLOGIE E METODICHE -->
+<section id="tecnologie">
+  <p class="sec-eyebrow">{{tecnologie.eyebrow}}</p>
+  <h2>{{{tecnologie.title_html}}}</h2>
+  <p class="sec-lead">{{tecnologie.lead}}</p>
+  <div class="tec-grid">
+<!-- BEGIN:tecnologie.cards -->
+    <div class="tec-card"><div class="tec-num">{{num}}</div><h3>{{title}}</h3><p>{{desc}}</p></div>
+<!-- END:tecnologie.cards -->
+  </div>
+</section>
+
+<!-- METODO -->
+<section id="metodo">
+  <p class="sec-eyebrow">{{metodo.eyebrow}}</p>
+  <h2>{{{metodo.title_html}}}</h2>
+  <p class="sec-lead">{{metodo.lead}}</p>
+  <div class="fasi-grid">
+<!-- BEGIN:metodo.fasi -->
+    <div class="fase"><div class="fase-n">{{num}}</div><h3>{{title}}</h3><p>{{desc}}</p></div>
+<!-- END:metodo.fasi -->
+  </div>
+</section>
+
+<!-- CHI SIAMO -->
+<section id="chi-siamo">
+  <div class="chi-img">
+    <img src="{{{chi_siamo.image}}}" alt="Dott. Claudio Lafortezza e team Studio Lafortezza" width="1050" height="1280" loading="lazy"/>
+    <p>{{chi_siamo.caption}}</p>
+  </div>
+  <div class="chi-content">
+    <p class="sec-eyebrow">{{chi_siamo.eyebrow}}</p>
+    <h2>{{{chi_siamo.title_html}}}</h2>
+    <p>{{chi_siamo.intro}}</p>
+    <div class="cred-list">
+<!-- BEGIN:chi_siamo.credentials -->
+      <div class="cred-item"><span class="cred-icon">✓</span>{{.}}</div>
+<!-- END:chi_siamo.credentials -->
+    </div>
+  </div>
+</section>
+
+<!-- PREZZI -->
+<section id="prezzi">
+  <p class="sec-eyebrow">{{prezzi.eyebrow}}</p>
+  <h2>{{{prezzi.title_html}}}</h2>
+  <p class="sec-lead">{{prezzi.lead}}</p>
+  <div class="prezzi-wrap">
+<!-- BEGIN:prezzi.columns -->
+    <div class="pz-col">
+<!-- BEGIN:groups -->
+<h3>{{heading}}</h3>
+<!-- BEGIN:rows -->
+      <div class="pz-row"><span class="pz-name">{{name}}{{#note}}<br><span class="pz-note">{{note}}</span>{{/note}}</span><span class="pz-val">{{value}}</span></div>
+<!-- END:rows -->
+      <div class="pz-divider"></div>
+<!-- END:groups -->
+    </div>
+<!-- END:prezzi.columns -->
+  </div>
+</section>
+
+<!-- PRENOTA -->
+<section id="prenota">
+  <div class="prenota-wrap">
+    <div class="prenota-left">
+      <p class="sec-eyebrow">Prenota</p>
+      <h2>Richiedi una <em>visita</em></h2>
+      <p>Scrivi su WhatsApp per risposta rapida, oppure compila il modulo. Ti ricontattiamo entro poche ore.</p>
+      <div class="contact-list">
+        <a class="ci" href="https://wa.me/393770807072"><div class="ci-icon">💬</div><div><div class="ci-main">377 080 7072</div><div class="ci-sub">WhatsApp &mdash; risposta rapida</div></div></a>
+        <a class="ci" href="tel:+393770807072"><div class="ci-icon">📞</div><div><div style="font-weight:600">377 080 7072</div><div class="ci-sub">Telefono</div></div></a>
+        <div class="ci" style="cursor:default"><div class="ci-icon">📍</div><div><div style="font-weight:600">Via Domenico Veneziano 4</div><div class="ci-sub">Milano &mdash; zona Corvetto &middot; M3 Gialla</div></div></div>
+      </div>
+      <div id="bookingBlock" class="booking-block" data-fallback-wa="https://wa.me/393770807072" data-fallback-label="Scrivi su WhatsApp per prenotare"></div>
+    </div>
+    <div class="form-box">
+      <h3>Richiedi una visita</h3>
+      <div class="fg-row">
+        <div class="fg"><label>Nome *</label><input type="text" id="fn" placeholder="Il tuo nome"/></div>
+        <div class="fg"><label>Telefono *</label><input type="tel" id="ft" placeholder="Il tuo numero"/></div>
+      </div>
+      <div class="fg"><label>Problema *</label><input type="text" id="fp" placeholder="Es. mal di schiena, cervicale..."/></div>
+      <div class="fg"><label>Trattamento</label>
+        <select id="ftr">
+          <option value="">Seleziona (opzionale)</option>
+          <option>Fisioterapia</option><option>Osteopatia</option><option>Onde d'urto</option>
+          <option>Human Tecar</option><option>Massoterapia / Linfodrenaggio</option>
+          <option>Nutrizione</option><option>Podologia / Plantari</option>
+          <option>Pilates / Pancafit</option><option>Non so ancora</option>
+        </select>
+      </div>
+      <div class="fg"><label>Note</label><textarea id="fn2" placeholder="Dettagli aggiuntivi..."></textarea></div>
+      <button class="btn-form" onclick="submitForm()">Invia richiesta su WhatsApp &#8594;</button>
+    </div>
+  </div>
+</section>
+
+<!-- DOVE SIAMO -->
+<section id="dove-siamo">
+  <div class="dove-top">
+    <p class="sec-eyebrow">Dove siamo</p>
+    <h2>Milano &middot; <em>Corvetto</em></h2>
+    <p class="dove-rag">Raggiungibile da Corvetto, Brenta, Corso Lodi, Rogoredo, Santa Giulia, Ripamonti e Porta Romana.</p>
+    <div class="dove-links">
+      <a class="dove-link" href="https://maps.google.com/?q=Via+Domenico+Veneziano+4+Milano" target="_blank" rel="noopener">Indicazioni &#8594;</a>
+      <a class="dove-link" href="https://wa.me/393770807072" target="_blank" rel="noopener">WhatsApp &#8594;</a>
+    </div>
+  </div>
+  <div class="dove-main">
+    <div class="dove-map">
+      <iframe
+        src="https://maps.google.com/maps?q=Studio+Lafortezza+Centro+di+Medicina+e+Benessere+Via+Domenico+Veneziano+4+Milano&output=embed&z=16&hl=it"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Studio Lafortezza — Via Domenico Veneziano 4, Milano Corvetto"
+      ></iframe>
+    </div>
+    <div class="dove-details">
+      <div class="dove-item"><span class="dove-label">Indirizzo</span><span class="dove-val">Via Domenico Veneziano 4, Milano</span></div>
+      <div class="dove-item"><span class="dove-label">Metro</span><span class="dove-val">M3 Gialla &mdash; Corvetto o Brenta</span></div>
+      <div class="dove-item"><span class="dove-label">Telefono</span><span class="dove-val"><a href="tel:+393770807072">377 080 7072</a></span></div>
+      <div class="dove-item"><span class="dove-label">WhatsApp</span><span class="dove-val"><a href="https://wa.me/393770807072">377 080 7072</a></span></div>
+      <div class="dove-item"><span class="dove-label">Email</span><span class="dove-val"><a href="mailto:info@studiolafortezza.it">info@studiolafortezza.it</a></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- RECENSIONI REALI -->
+<section id="recensioni">
+  <div class="rec-header">
+    <div style="display:flex;align-items:center;gap:.5rem">
+      <svg width="26" height="26" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+      <span class="rec-g-title">Recensioni Google</span>
+    </div>
+    <div class="rec-stars-row"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="rec-score">4,9 &middot; oltre 84 recensioni verificate</span></div>
+  </div>
+  <div class="rec-grid">
+    <div class="rec-card"><div class="rec-meta"><span class="rec-name">Elisa Indelicato</span><span class="rec-date">1 anno fa</span></div><div class="rec-card-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rec-text">Mi sono rivolta a Claudio per un forte mal di schiena. Grazie alla sua preparazione e al programma condiviso sto risolvendo i miei problemi. La precisione nel lavoro e la capacit&#224; di analisi lo rendono uno dei professionisti pi&#249; affidabili. Mai pi&#249; senza!</p></div>
+    <div class="rec-card"><div class="rec-meta"><span class="rec-name">Riccardo Caniglia</span><span class="rec-date">5 mesi fa</span></div><div class="rec-card-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rec-text">Grande scoperta!! Ho fatto presso di loro il recupero post intervento a menisco e crociato anteriore, grandissima professionalit&#224;, competenza e gentilezza. Consigliatissimo!!</p></div>
+    <div class="rec-card"><div class="rec-meta"><span class="rec-name">Cinzia Girelli</span><span class="rec-date">5 mesi fa</span></div><div class="rec-card-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rec-text">Sono andata dal Dott. Claudio dopo un intervento alla spalla con protesi. Mi sono trovata da subito a mio agio, il dottore &#232; un serio professionista che mi ha e mi sta tutt&#8217;ora seguendo con pazienza durante il mio percorso con ottimi risultati. Lo consiglio vivamente.</p></div>
+    <div class="rec-card"><div class="rec-meta"><span class="rec-name">Loris Micelotta</span><span class="rec-date">1 mese fa</span></div><div class="rec-card-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rec-text">Mi sono rivolto a Claudio per una distorsione al ginocchio. Abbiamo fatto sedute di Tecar e fisioterapia e il recupero &#232; andato alla grande. Lo consiglio sicuramente se cercate qualcuno di bravo e professionale!</p></div>
+    <div class="rec-card"><div class="rec-meta"><span class="rec-name">Ludovica D&#8217;urso</span><span class="rec-date">4 settimane fa</span></div><div class="rec-card-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rec-text">Mi sono rivolta al Dott. Lafortezza perch&#233; avvertivo un forte dolore alla spalla da diversi mesi. Dopo la prima visita e diversi test mi ha consigliato un&#8217;ecografia. In effetti c&#8217;era una piccola lesione del tendine. Dopo il percorso il dolore alla spalla &#232; progressivamente scomparso. Consigliatissimo!</p></div>
+    <div class="rec-card"><div class="rec-meta"><span class="rec-name">Stefania Manco</span><span class="rec-date">1 mese fa</span></div><div class="rec-card-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rec-text">Mi sono affidata all&#8217;esperienza di Claudio gi&#224; da diversi anni. Claudio &#232; un professionista molto competente e scrupoloso. Oltre ad essere molto bravo, &#232; anche empatico e simpatico. Affidatevi a lui con fiducia.</p></div>
+    <div class="rec-card"><div class="rec-meta"><span class="rec-name">Egidio Stefani</span><span class="rec-date">1 mese fa</span></div><div class="rec-card-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rec-text">Un Centro di eccellenza, molto attrezzato. Claudio attento, competente e gentilissimo. Mi ha aiutato a risolvere una infiammazione del tendine d&#8217;Achille. Lo consiglio vivamente a tutti.</p></div>
+    <div class="rec-card"><div class="rec-meta"><span class="rec-name">Pietro Cerutti</span><span class="rec-date">1 mese fa</span></div><div class="rec-card-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rec-text">Il dott. Lafortezza &#232; un professionista molto competente nel suo mestiere, molto cordiale e disponibile. Ha guarito i miei dolori in maniera definitiva fornendomi anche un percorso di riabilitazione guidata. Un successo sotto tutti i punti di vista!</p></div>
+  </div>
+  <a class="rec-cta" href="https://g.page/r/CZPa9jYs_dtBEBM/review" target="_blank" rel="noopener">Leggi tutte le recensioni su Google &#8594;</a>
+</section>
+
+<footer>
+  <a class="footer-logo" href="#hero"><img src="{{{brand.logo}}}" alt="Studio Lafortezza" width="621" height="212"/></a>
+  <p class="footer-info">Studio Lafortezza &mdash; Via Domenico Veneziano 4, Milano &middot; 377 080 7072</p>
+  <ul class="footer-links">
+    <li><a href="#servizi">Servizi</a></li>
+    <li><a href="#prezzi">Prezzi</a></li>
+    <li><a href="#prenota">Prenota</a></li>
+    <li><a href="#dove-siamo">Dove siamo</a></li>
+    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+    <li><a href="cookie-policy.html">Cookie Policy</a></li>
+  </ul>
+</footer>
+
+<a class="float-wa" href="https://wa.me/393770807072" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+window.addEventListener('scroll',()=>{document.getElementById('mainNav').classList.toggle('scrolled',window.scrollY>60);});
+/*{{BUILD:problemi_md}}*/
+function openModal(k){const d=md[k];document.getElementById('mTitle').textContent=d.t;document.getElementById('mDesc').textContent=d.d;document.getElementById('mSint').innerHTML=d.s.map(s=>'<li>'+s+'</li>').join('');document.getElementById('modalOverlay').classList.add('open');document.body.style.overflow='hidden';}
+function closeModal(){document.getElementById('modalOverlay').classList.remove('open');document.body.style.overflow='';}
+function closeModalBg(e){if(e.target===document.getElementById('modalOverlay'))closeModal();}
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open');}
+function submitForm(){
+  const n=document.getElementById('fn').value.trim(),t=document.getElementById('ft').value.trim(),p=document.getElementById('fp').value.trim(),tr=document.getElementById('ftr').value,no=document.getElementById('fn2').value.trim();
+  if(!n||!t||!p){alert('Compila nome, telefono e problema.');return;}
+  let m='Salve, mi chiamo '+n+'.\nTelefono: '+t+'\nProblema: '+p;
+  if(tr)m+='\nTrattamento: '+tr;
+  if(no)m+='\nNote: '+no;
+  m+='\n\nVorrei prenotare una visita.';
+  window.open('https://wa.me/393770807072?text='+encodeURIComponent(m),'_blank');
+}
+function cbA(){localStorage.setItem('lf_c','a');document.getElementById('cb').classList.add('hidden');if(window.renderBooking)window.renderBooking();}
+function cbD(){localStorage.setItem('lf_c','d');document.getElementById('cb').classList.add('hidden');}
+(function(){if(localStorage.getItem('lf_c'))document.getElementById('cb').classList.add('hidden');})();
+</script>
+<script>window.__BOOKING_CONFIG__={{{booking_json}}};</script>
+<script src="/booking.js"></script>
+</body>
+</html>

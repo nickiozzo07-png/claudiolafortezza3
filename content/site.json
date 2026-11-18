@@ -1,0 +1,447 @@
+{
+  "brand": {
+    "logo": "/images/logo.png"
+  },
+  "hero": {
+    "eyebrow": "Studio Lafortezza · Centro di Medicina e Benessere",
+    "title_line1": "Torna a muoverti",
+    "title_line2": "senza dolore",
+    "subtitle": "Fisioterapia, Osteopatia, Riabilitazione a Milano. Trattamenti personalizzati costruiti sulla tua persona, non su protocolli standard.",
+    "bullets": [
+      {
+        "text": "Fisioterapia e Osteopatia",
+        "star": false
+      },
+      {
+        "text": "Onde d’urto e Human Tecar",
+        "star": false
+      },
+      {
+        "text": "Podologia e Plantari",
+        "star": false
+      },
+      {
+        "text": "Nutrizione e Pilates",
+        "star": false
+      },
+      {
+        "text": "4,9/5★ oltre 84 recensioni verificate",
+        "star": true
+      },
+      {
+        "text": "Milano — zona Corvetto",
+        "star": false
+      }
+    ],
+    "trust_badges": [
+      "Albo FNOFI n.1130",
+      "Registro Ost. d’Italia",
+      "Provider Graston",
+      "4,9★ su Google"
+    ],
+    "bg_image": "/images/hero-bg.jpg"
+  },
+  "problemi": {
+    "eyebrow": "Problemi trattati",
+    "title_html": "Riconosci il <em>tuo problema?</em>",
+    "lead": "Clicca su un problema per scoprire sintomi e come possiamo aiutarti.",
+    "items": [
+      {
+        "key": "schiena",
+        "grid_label": "Mal di schiena e cervicale",
+        "title": "Mal di schiena e cervicale",
+        "desc": "Il mal di schiena e la cervicalgia sono tra le cause più comuni di dolore cronico.",
+        "sintomi": [
+          "Rigidità al risveglio",
+          "Dolore che si irradia al braccio o alla gamba",
+          "Difficoltà a girarsi o piegarsi",
+          "Dolore durante lavoro al PC o alla guida",
+          "Mal di testa associato alla cervicalgia"
+        ]
+      },
+      {
+        "key": "sciatica",
+        "grid_label": "Sciatalgie ed ernie del disco",
+        "title": "Sciatalgie ed ernie del disco",
+        "desc": "Il dolore sciatico è causato dalla compressione del nervo sciatico. Può derivare da ernia del disco, stenosi spinale o contrattura muscolare.",
+        "sintomi": [
+          "Dolore che scende lungo la gamba",
+          "Bruciore o formicolio all’arto",
+          "Debolezza muscolare",
+          "Peggioramento da seduto",
+          "Difficoltà a stare in piedi a lungo"
+        ]
+      },
+      {
+        "key": "spalla",
+        "grid_label": "Dolore a spalla, ginocchio, anca",
+        "title": "Dolore a spalla, ginocchio, anca",
+        "desc": "I dolori articolari limitano i movimenti quotidiani e sportivi. Possono derivare da infiammazioni, traumi, usura o sovraccarico funzionale.",
+        "sintomi": [
+          "Dolore durante i movimenti",
+          "Gonfiore o calore locale",
+          "Limitazione del movimento",
+          "Scricchiolio articolare",
+          "Instabilità o cedimento"
+        ]
+      },
+      {
+        "key": "tendiniti",
+        "grid_label": "Tendiniti e calcificazioni",
+        "title": "Tendiniti e calcificazioni",
+        "desc": "Le tendiniti e le calcificazioni sono infiammazioni e depositi calcifici nei tendini, spesso dovuti a sovraccarico o microtraumi ripetuti.",
+        "sintomi": [
+          "Dolore localizzato al tendine",
+          "Rigidità al mattino",
+          "Gonfiore locale",
+          "Dolore durante e dopo l’attività",
+          "Dolore notturno"
+        ]
+      },
+      {
+        "key": "sportivi",
+        "grid_label": "Infortuni sportivi",
+        "title": "Infortuni sportivi",
+        "desc": "Distorsioni, stiramenti, strappi muscolari e lesioni legamentose sono frequenti negli sportivi.",
+        "sintomi": [
+          "Dolore acuto post-traumatico",
+          "Gonfiore rapido",
+          "Ematoma",
+          "Limitazione funzionale",
+          "Instabilità articolare"
+        ]
+      },
+      {
+        "key": "chirurgia",
+        "grid_label": "Recupero post-chirurgico",
+        "title": "Recupero post-chirurgico",
+        "desc": "Dopo un intervento ortopedico il recupero funzionale richiede un percorso fisioterapico strutturato e progressivo.",
+        "sintomi": [
+          "Rigidità post-operatoria",
+          "Debolezza muscolare",
+          "Dolore residuo",
+          "Limitazione nei movimenti",
+          "Paura del movimento"
+        ]
+      },
+      {
+        "key": "fratture",
+        "grid_label": "Fratture e protesi",
+        "title": "Fratture e protesi",
+        "desc": "Le fratture e gli interventi di protesi richiedono un percorso riabilitativo per recuperare forza, mobilità e autonomia.",
+        "sintomi": [
+          "Debolezza post-immobilizzazione",
+          "Perdita di mobilità",
+          "Dolore residuo",
+          "Difficoltà nei movimenti quotidiani",
+          "Instabilità articolare"
+        ]
+      },
+      {
+        "key": "scoliosi",
+        "grid_label": "Scoliosi e problematiche posturali",
+        "title": "Scoliosi e problematiche posturali",
+        "desc": "La scoliosi e le alterazioni posturali possono causare dolore cronico, squilibri muscolari e limitazioni funzionali.",
+        "sintomi": [
+          "Spalle asimmetriche",
+          "Dolore lombare cronico",
+          "Affaticamento muscolare",
+          "Postura scorretta",
+          "Tensione cervicale"
+        ]
+      },
+      {
+        "key": "fascite",
+        "grid_label": "Fascite plantare e sperone",
+        "title": "Fascite plantare e sperone calcaneare",
+        "desc": "La fascite plantare è un’infiammazione della fascia plantare che causa dolore intenso al tallone.",
+        "sintomi": [
+          "Dolore al tallone al mattino",
+          "Difficoltà a caricare il peso",
+          "Dolore dopo lunghe camminate",
+          "Bruciore sotto il piede",
+          "Tensione al polpaccio"
+        ]
+      },
+      {
+        "key": "distorsione",
+        "grid_label": "Distorsione caviglia",
+        "title": "Distorsione caviglia",
+        "desc": "La distorsione alla caviglia è una delle lesioni sportive più comuni, causata da una storta improvvisa che provoca stiramento o rottura dei legamenti.",
+        "sintomi": [
+          "Dolore dopo una storta",
+          "Gonfiore rapido",
+          "Livido",
+          "Difficoltà a camminare",
+          "Instabilità articolare"
+        ]
+      },
+      {
+        "key": "epicondilite",
+        "grid_label": "Epicondilite",
+        "title": "Epicondilite",
+        "desc": "Il ’gomito del tennista’ è un’infiammazione dei tendini dell’avambraccio sull’epicondilo dell’omero.",
+        "sintomi": [
+          "Dolore al gomito laterale",
+          "Debolezza nella presa",
+          "Dolore nell’estendere il polso",
+          "Formicolio all’avambraccio",
+          "Difficoltà a serrare oggetti"
+        ]
+      }
+    ]
+  },
+  "bridge": {
+    "title": "Hai riconosciuto il tuo problema?",
+    "text": "Chiamaci e dopo una valutazione iniziale sceglieremo il trattamento più adatto al tuo caso, combinando fisioterapia, osteopatia, onde d’urto e terapie strumentali."
+  },
+  "servizi": {
+    "eyebrow": "Cosa facciamo",
+    "title_html": "Dal dolore al <em>benessere</em>",
+    "lead": "Servizi e professionalità per ogni fase del tuo percorso.",
+    "cards": [
+      {
+        "icon_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"22\" height=\"22\"><circle cx=\"12\" cy=\"4\" r=\"1.5\"/><path d=\"M8 9c0 0 1.5-1 4-1s4 1 4 1\"/><path d=\"M7 9l-1.5 6h2l1 4h7l1-4h2L17 9\"/><path d=\"M9 15h6\"/></svg>",
+        "title": "Fisioterapia",
+        "desc": "Percorsi riabilitativi per recuperare movimento e funzionalità dopo dolore, trauma o intervento.",
+        "link": "https://www.claudiolafortezza.it/servizi/",
+        "link_text": "Scopri di più"
+      },
+      {
+        "icon_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"22\" height=\"22\"><path d=\"M12 2C8 2 6 5 6 8c0 2 1 3.5 2 4.5L6 20h12l-2-7.5c1-1 2-2.5 2-4.5 0-3-2-6-6-6z\"/><path d=\"M9 8c0 0 1 2 3 2s3-2 3-2\"/><line x1=\"12\" y1=\"10\" x2=\"12\" y2=\"14\"/></svg>",
+        "title": "Osteopatia",
+        "desc": "Trattamento manuale per mobilità articolare e rigidità. Si lavora sulla causa, non solo sul sintomo.",
+        "link": "https://www.claudiolafortezza.it/servizi/osteopatia/",
+        "link_text": "Scopri di più"
+      },
+      {
+        "icon_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"22\" height=\"22\"><path d=\"M2 12c1-3 2-3 3 0s2 3 3 0 2-3 3 0 2 3 3 0 2-3 3 0\"/><line x1=\"12\" y1=\"6\" x2=\"12\" y2=\"3\"/><line x1=\"12\" y1=\"18\" x2=\"12\" y2=\"21\"/><line x1=\"18\" y1=\"12\" x2=\"21\" y2=\"12\"/><line x1=\"6\" y1=\"12\" x2=\"3\" y2=\"12\"/></svg>",
+        "title": "Onde d’urto",
+        "desc": "Per fascite plantare, sperone calcaneare, calcificazioni, epicondilite e tendinopatie.",
+        "link": "https://www.claudiolafortezza.it/servizi/terapie-strumentali/onda-d-urto-ems-1/",
+        "link_text": "Scopri di più"
+      },
+      {
+        "icon_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"22\" height=\"22\"><path d=\"M9 3H5L3 12h4l-2 9 12-11h-5l2-7H9z\"/></svg>",
+        "title": "Human Tecar",
+        "desc": "Riduzione del dolore e recupero più rapido nelle fasi acute e croniche.",
+        "link": "https://www.claudiolafortezza.it/humantecarterapia/",
+        "link_text": "Scopri di più"
+      },
+      {
+        "icon_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"22\" height=\"22\"><path d=\"M20 8c0-1.7-1.3-3-3-3s-3 1.3-3 3v4l-2 2-2-2V8c0-1.7-1.3-3-3-3S4 6.3 4 8v8c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8z\"/><line x1=\"12\" y1=\"14\" x2=\"12\" y2=\"18\"/></svg>",
+        "title": "Massoterapia e linfodrenaggio",
+        "desc": "Per tensioni muscolari, contratture, gonfiore e recupero dopo attività fisica.",
+        "link": "https://www.claudiolafortezza.it/massoterapia/",
+        "link_text": "Scopri di più"
+      },
+      {
+        "icon_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"22\" height=\"22\"><path d=\"M12 3c-1 0-3 1-3 3 0 1.5 1 2.5 3 2.5s3-1 3-2.5c0-2-2-3-3-3z\"/><path d=\"M6.5 8C4 8 2 10.5 2 13.5 2 18 5 22 8 22c1.5 0 2.5-.8 4-.8s2.5.8 4 .8c3 0 6-4 6-8.5C22 10.5 20 8 17.5 8c-1.5 0-2.5.8-4 1-.3 0-.7.1-1.5 0-1.5-.2-2.5-1-4-1z\"/><path d=\"M12 5.5v2.5\"/></svg>",
+        "title": "Nutrizione",
+        "desc": "Percorsi alimentari personalizzati con analisi delle abitudini e degli obiettivi.",
+        "link": "https://www.claudiolafortezza.it/servizi/visita-nutrizionale-con-dieta/",
+        "link_text": "Scopri di più"
+      },
+      {
+        "icon_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"22\" height=\"22\"><path d=\"M5 20c0 0 1-8 2-10 1-2 3-2 4-1 1 1 1 3 3 3s3-1 4-1c1 0 1 1 1 2 0 3-2 7-5 7H5z\"/><path d=\"M7 10c0-3 2-7 5-7\"/></svg>",
+        "title": "Podologia",
+        "desc": "Valutazione podologica, trattamento di calli, unghie incarnite e patologie del piede.",
+        "link": "https://www.claudiolafortezza.it/podologo/",
+        "link_text": "Scopri di più"
+      },
+      {
+        "icon_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"22\" height=\"22\"><path d=\"M6 20c0 0 0-8 1-11 1-2 3-3 5-3s4 1 5 3c1 2 1 4 0 6-1 2-3 3-3 5H6z\"/><line x1=\"8\" y1=\"14\" x2=\"14\" y2=\"14\"/><line x1=\"9\" y1=\"17\" x2=\"13\" y2=\"17\"/></svg>",
+        "title": "Plantari su misura",
+        "desc": "Esame baropodometrico computerizzato e plantari ortopedici personalizzati.",
+        "link": "https://www.claudiolafortezza.it/plantari/",
+        "link_text": "Scopri di più"
+      },
+      {
+        "icon_svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"22\" height=\"22\"><circle cx=\"12\" cy=\"4\" r=\"1.5\"/><path d=\"M5 9l3 2 4-2 4 2 3-2\"/><path d=\"M8 11v5\"/><path d=\"M16 11v5\"/><path d=\"M6 20l2-4h8l2 4\"/><line x1=\"8\" y1=\"16\" x2=\"16\" y2=\"16\"/></svg>",
+        "title": "Pilates e Pancafit",
+        "desc": "Mini corsi di movimento, postura e rinforzo per prevenzione e mantenimento. Max 5 persone.",
+        "link": "https://www.claudiolafortezza.it/pilates/",
+        "link_text": "Scopri di più"
+      }
+    ]
+  },
+  "tecnologie": {
+    "eyebrow": "Approccio specialistico",
+    "title_html": "Tecnologie e metodiche <em>specialistiche</em>",
+    "lead": "Strumenti e tecniche avanzate integrati nei percorsi per risultati concreti e duraturi.",
+    "cards": [
+      {
+        "num": "01",
+        "title": "Onde d’urto",
+        "desc": "Ideali per tendiniti, fascite plantare, calcificazioni e dolore cronico resistente."
+      },
+      {
+        "num": "02",
+        "title": "Human Tecar",
+        "desc": "Riduzione del dolore, recupero più rapido nelle fasi acute e croniche."
+      },
+      {
+        "num": "03",
+        "title": "Graston Technique",
+        "desc": "Trattamento di aderenze e cicatrici dei tessuti molli per recupero funzionale."
+      },
+      {
+        "num": "04",
+        "title": "Pancafit",
+        "desc": "Riequilibrio posturale, scoliosi, rigidità e mantenimento dei risultati nel tempo."
+      }
+    ]
+  },
+  "metodo": {
+    "eyebrow": "Come lavoriamo",
+    "title_html": "Tre <em>fasi</em>",
+    "lead": "Un metodo chiaro per portarti dal dolore al movimento.",
+    "fasi": [
+      {
+        "num": "01",
+        "title": "Valutazione",
+        "desc": "Si parte sempre da una valutazione per capire l’origine del dolore e il livello funzionale."
+      },
+      {
+        "num": "02",
+        "title": "Trattamento",
+        "desc": "Il percorso integra terapia manuale, osteopatia, Tecar e onde d’urto in base al caso specifico."
+      },
+      {
+        "num": "03",
+        "title": "Mantenimento",
+        "desc": "Esercizi terapeutici e strategie per mantenere il risultato e ridurre le recidive nel tempo."
+      }
+    ]
+  },
+  "chi_siamo": {
+    "caption": "Dott. Claudio Lafortezza · Fisioterapista · Osteopata · Milano",
+    "eyebrow": "Chi siamo",
+    "title_html": "Un team <em>multidisciplinare</em> al tuo fianco",
+    "intro": "Studio Lafortezza è un centro di medicina dove professionisti con competenze diverse collaborano per offrire percorsi multidisciplinari personalizzati sulle esigenze di ogni paziente.",
+    "credentials": [
+      "Oltre 12 anni di esperienza",
+      "Fisioterapia e Osteopatia",
+      "Podologia e Plantari su misura",
+      "Nutrizione e Massoterapia",
+      "Mini corsi Pilates e Pancafit",
+      "Oltre 84 recensioni verificate · 4,9★"
+    ],
+    "image": "/images/chi-siamo.jpg"
+  },
+  "prezzi": {
+    "eyebrow": "Tariffe",
+    "title_html": "Prezzi <em>2026</em>",
+    "lead": "Tariffe chiare e trasparenti. Per informazioni scrivi su WhatsApp.",
+    "columns": [
+      {
+        "groups": [
+          {
+            "heading": "Osteopatia e Fisioterapia",
+            "rows": [
+              {
+                "name": "Prima visita osteopatica",
+                "value": "70€"
+              },
+              {
+                "name": "Trattamenti successivi",
+                "value": "60€"
+              },
+              {
+                "name": "Fisioterapia",
+                "value": "50€"
+              },
+              {
+                "name": "Ciclo da 10 FKT",
+                "value": "480€"
+              }
+            ]
+          },
+          {
+            "heading": "Terapie Strumentali",
+            "rows": [
+              {
+                "name": "Tecar terapia",
+                "value": "45€"
+              },
+              {
+                "name": "Ciclo di 10 Tecar",
+                "value": "430€"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "groups": [
+          {
+            "heading": "Trattamenti Manuali",
+            "rows": [
+              {
+                "name": "Massoterapia",
+                "value": "40€"
+              },
+              {
+                "name": "Linfodrenaggio",
+                "value": "60€"
+              },
+              {
+                "name": "Coppettazione",
+                "value": "50€"
+              }
+            ]
+          },
+          {
+            "heading": "Nutrizione",
+            "rows": [
+              {
+                "name": "Prima visita nutrizionale",
+                "value": "120€"
+              },
+              {
+                "name": "Controlli successivi",
+                "value": "80€"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "groups": [
+          {
+            "heading": "Podologia",
+            "rows": [
+              {
+                "name": "Visita podologica",
+                "value": "60€"
+              },
+              {
+                "name": "Esame baropodometrico",
+                "value": "120€"
+              },
+              {
+                "name": "Plantari su misura",
+                "value": "250€"
+              }
+            ]
+          },
+          {
+            "heading": "Movimento e Postura",
+            "rows": [
+              {
+                "name": "Pilates Matwork",
+                "value": "19€/lez.",
+                "note": "max 5 persone"
+              },
+              {
+                "name": "Pancafit",
+                "value": "23€/lez.",
+                "note": "max 5 persone"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

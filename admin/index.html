@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Pannello di gestione | Studio Lafortezza</title>
 <meta name="robots" content="noindex, nofollow"/>
+<!-- Absolute path: Vercel's cleanUrls serves this page at /admin (no
+     trailing slash), so Decap's default relative "config.yml" lookup
+     resolves to the site root and 404s. Pin it explicitly instead. -->
+<link href="/admin/config.yml" type="text/yaml" rel="cms-config-url"/>
 </head>
 <body>
 <script src="https://unpkg.com/decap-cms@^3.1.0/dist/decap-cms.js"></script>

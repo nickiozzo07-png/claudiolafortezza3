@@ -14,13 +14,6 @@ function parseCookies(header) {
 
 function renderMessage(status, payload, visibleText) {
   // Matches decap-cms-lib-auth's NetlifyAuthenticator exactly (verified
-  // against its published source): the opener is listening for the literal
-  // string "authorizing:github" and, on receiving it, echoes it straight
-  // back to this popup — only THEN does it start listening for the real
-  // "authorization:github:<status>:<payload>" result. Skipping that
-  // handshake means the opener never attaches its real listener, so the
-  // result message (even if delivered) is silently ignored.
-  // Matches decap-cms-lib-auth's NetlifyAuthenticator exactly (verified
   // against its published source): the opener listens for the literal
   // string "authorizing:github" and echoes that exact string back — only
   // THEN does it start listening for the real result. The popup must

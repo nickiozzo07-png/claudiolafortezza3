@@ -11,14 +11,6 @@
 <link href="/admin/config.yml" type="text/yaml" rel="cms-config-url"/>
 </head>
 <body>
-<!-- TEMP DEBUG: logs every postMessage this tab receives, independent of
-     Decap's own handling, to see whether the popup's message arrives here
-     at all. Remove once the login works. -->
-<script>
-window.addEventListener('message', function(e) {
-  console.log('[debug] messaggio ricevuto, origin=' + e.origin + ' data=' + e.data);
-}, false);
-</script>
 <script src="https://unpkg.com/decap-cms@^3.1.0/dist/decap-cms.js"></script>
 </body>
 </html>

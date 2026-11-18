@@ -13,23 +13,31 @@ function parseCookies(header) {
 }
 
 function renderMessage(status, payload, visibleText) {
-  // Visible text so a stuck/blocked popup is readable instead of blank white.
-  // Resends the result a few times in case the opener's listener attaches a
-  // beat after this popup loads, then closes itself.
+  // Matches decap-cms-lib-auth's NetlifyAuthenticator exactly (verified
+  // against its published source): the opener is listening for the literal
+  // string "authorizing:github" and, on receiving it, echoes it straight
+  // back to this popup — only THEN does it start listening for the real
+  // "authorization:github:<status>:<payload>" result. Skipping that
+  // handshake means the opener never attaches its real listener, so the
+  // result message (even if delivered) is silently ignored.
   const message = `authorization:github:${status}:` + JSON.stringify(payload);
   return `<!doctype html><html><body style="font-family:sans-serif;padding:2rem;color:#1a2e35">
 <p>${visibleText}</p>
 <script>
 (function() {
-  function send() {
-    if (window.opener) window.opener.postMessage(${JSON.stringify(message)}, '*');
+  var iv;
+  function receiveMessage(e) {
+    clearInterval(iv);
+    window.opener.postMessage(${JSON.stringify(message)}, e.origin);
+    window.removeEventListener('message', receiveMessage, false);
+    setTimeout(function() { window.close(); }, 1000);
   }
-  send();
+  window.addEventListener('message', receiveMessage, false);
   var tries = 0;
-  var iv = setInterval(function() {
-    send();
+  iv = setInterval(function() {
+    if (window.opener) window.opener.postMessage('authorizing:github', '*');
     tries++;
-    if (tries > 10) { clearInterval(iv); window.close(); }
+    if (tries > 10) clearInterval(iv);
   }, 300);
 })();
 </script></body></html>`;

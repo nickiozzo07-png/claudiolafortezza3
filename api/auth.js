@@ -21,7 +21,7 @@ module.exports = (req, res) => {
   const authorizeUrl = new URL(`${host}/login/oauth/authorize`);
   authorizeUrl.searchParams.set('client_id', GITHUB_OAUTH_CLIENT_ID);
   authorizeUrl.searchParams.set('redirect_uri', redirectUri);
-  authorizeUrl.searchParams.set('scope', 'repo user');
+  authorizeUrl.searchParams.set('scope', 'repo');
   authorizeUrl.searchParams.set('state', state);
 
   res.writeHead(302, { Location: authorizeUrl.toString() });

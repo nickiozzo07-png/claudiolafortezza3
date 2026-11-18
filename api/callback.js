@@ -20,35 +20,32 @@ function renderMessage(status, payload, visibleText) {
   // "authorization:github:<status>:<payload>" result. Skipping that
   // handshake means the opener never attaches its real listener, so the
   // result message (even if delivered) is silently ignored.
+  // Matches decap-cms-lib-auth's NetlifyAuthenticator exactly (verified
+  // against its published source): the opener listens for the literal
+  // string "authorizing:github" and echoes that exact string back — only
+  // THEN does it start listening for the real result. The popup must
+  // ignore any other incoming message (browser extensions and the like
+  // also post messages into every page) and respond only to that echo.
   const message = `authorization:github:${status}:` + JSON.stringify(payload);
   return `<!doctype html><html><body style="font-family:sans-serif;padding:2rem;color:#1a2e35">
 <p>${visibleText}</p>
-<pre id="debug" style="background:#f4f7f8;padding:1rem;border-radius:8px;white-space:pre-wrap;word-break:break-all;font-size:12px"></pre>
 <script>
 (function() {
-  var dbg = document.getElementById('debug');
-  function log(line) { dbg.textContent += new Date().toLocaleTimeString() + ' ' + line + '\\n'; }
-  log('window.opener presente: ' + (!!window.opener));
   var iv;
-  window.addEventListener('message', function(e) {
-    log('RICEVUTO da popup: origin=' + e.origin + ' data=' + e.data);
-  }, false);
   function receiveMessage(e) {
-    log('-> handshake ricevuto, rispondo col risultato');
+    if (e.data !== 'authorizing:github') return;
     clearInterval(iv);
     window.opener.postMessage(${JSON.stringify(message)}, e.origin);
     window.removeEventListener('message', receiveMessage, false);
+    setTimeout(function() { window.close(); }, 500);
   }
   window.addEventListener('message', receiveMessage, false);
   var tries = 0;
   iv = setInterval(function() {
-    if (window.opener) {
-      window.opener.postMessage('authorizing:github', '*');
-      log('inviato "authorizing:github" (tentativo ' + (tries+1) + ')');
-    }
+    if (window.opener) window.opener.postMessage('authorizing:github', '*');
     tries++;
-    if (tries > 8) { clearInterval(iv); log('STOP tentativi handshake.'); }
-  }, 400);
+    if (tries > 15) clearInterval(iv);
+  }, 300);
 })();
 </script></body></html>`;
 }

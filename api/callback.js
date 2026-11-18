@@ -12,18 +12,27 @@ function parseCookies(header) {
   return out;
 }
 
-function renderMessage(status, payload) {
-  return `<!doctype html><html><body><script>
+function renderMessage(status, payload, visibleText) {
+  // Visible text so a stuck/blocked popup is readable instead of blank white.
+  // Sends the result straight away rather than waiting for an acknowledgement
+  // from the opener (current Decap CMS never sends one, so waiting hangs
+  // forever) — resends a few times in case the opener's listener attaches a
+  // beat after this popup loads, then closes itself.
+  const message = `authorization:github:${status}:` + JSON.stringify(payload);
+  return `<!doctype html><html><body style="font-family:sans-serif;padding:2rem;color:#1a2e35">
+<p>${visibleText}</p>
+<script>
 (function() {
-  function receiveMessage(e) {
-    window.opener.postMessage(
-      '${status}:github:' + JSON.stringify(${JSON.stringify(payload)}),
-      e.origin
-    );
-    window.removeEventListener('message', receiveMessage, false);
+  function send() {
+    if (window.opener) window.opener.postMessage(${JSON.stringify(message)}, '*');
   }
-  window.addEventListener('message', receiveMessage, false);
-  window.opener.postMessage('authorizing:github', '*');
+  send();
+  var tries = 0;
+  var iv = setInterval(function() {
+    send();
+    tries++;
+    if (tries > 10) { clearInterval(iv); window.close(); }
+  }, 300);
 })();
 </script></body></html>`;
 }
@@ -44,7 +53,11 @@ module.exports = async (req, res) => {
     return;
   }
   if (!code || !state || state !== cookies.decap_oauth_state) {
-    res.status(400).send(renderMessage('authorization:error', { message: 'Invalid or expired OAuth state.' }));
+    res.status(400).send(renderMessage(
+      'error',
+      { message: 'Invalid or expired OAuth state.' },
+      'Sessione di login scaduta o non valida. Chiudi questa finestra e riprova.'
+    ));
     return;
   }
 
@@ -61,12 +74,24 @@ module.exports = async (req, res) => {
     const tokenData = await tokenRes.json();
 
     if (!tokenData.access_token) {
-      res.status(400).send(renderMessage('authorization:error', { message: tokenData.error_description || 'GitHub did not return an access token.' }));
+      res.status(400).send(renderMessage(
+        'error',
+        { message: tokenData.error_description || 'GitHub did not return an access token.' },
+        'GitHub non ha restituito un token valido: ' + (tokenData.error_description || tokenData.error || 'errore sconosciuto') + '. Chiudi questa finestra e riprova.'
+      ));
       return;
     }
 
-    res.status(200).send(renderMessage('authorization:success', { token: tokenData.access_token, provider: 'github' }));
+    res.status(200).send(renderMessage(
+      'success',
+      { token: tokenData.access_token, provider: 'github' },
+      'Accesso riuscito. Questa finestra si chiuderà da sola tra un istante...'
+    ));
   } catch (err) {
-    res.status(500).send(renderMessage('authorization:error', { message: 'OAuth exchange failed.' }));
+    res.status(500).send(renderMessage(
+      'error',
+      { message: 'OAuth exchange failed.' },
+      'Errore di comunicazione con GitHub. Chiudi questa finestra e riprova.'
+    ));
   }
 };

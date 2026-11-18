@@ -8,7 +8,7 @@ backend:
   branch: main
   # Must be the site's own production domain (where /api/auth and
   # /api/callback are deployed) — update if the domain changes.
-  base_url: https://studiolafortezza.it
+  base_url: https://www.studiolafortezza.it
   auth_endpoint: api/auth
 
 publish_mode: simple

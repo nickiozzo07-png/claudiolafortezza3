@@ -23,22 +23,32 @@ function renderMessage(status, payload, visibleText) {
   const message = `authorization:github:${status}:` + JSON.stringify(payload);
   return `<!doctype html><html><body style="font-family:sans-serif;padding:2rem;color:#1a2e35">
 <p>${visibleText}</p>
+<pre id="debug" style="background:#f4f7f8;padding:1rem;border-radius:8px;white-space:pre-wrap;word-break:break-all;font-size:12px"></pre>
 <script>
 (function() {
+  var dbg = document.getElementById('debug');
+  function log(line) { dbg.textContent += new Date().toLocaleTimeString() + ' ' + line + '\\n'; }
+  log('window.opener presente: ' + (!!window.opener));
   var iv;
+  window.addEventListener('message', function(e) {
+    log('RICEVUTO da popup: origin=' + e.origin + ' data=' + e.data);
+  }, false);
   function receiveMessage(e) {
+    log('-> handshake ricevuto, rispondo col risultato');
     clearInterval(iv);
     window.opener.postMessage(${JSON.stringify(message)}, e.origin);
     window.removeEventListener('message', receiveMessage, false);
-    setTimeout(function() { window.close(); }, 1000);
   }
   window.addEventListener('message', receiveMessage, false);
   var tries = 0;
   iv = setInterval(function() {
-    if (window.opener) window.opener.postMessage('authorizing:github', '*');
+    if (window.opener) {
+      window.opener.postMessage('authorizing:github', '*');
+      log('inviato "authorizing:github" (tentativo ' + (tries+1) + ')');
+    }
     tries++;
-    if (tries > 10) clearInterval(iv);
-  }, 300);
+    if (tries > 8) { clearInterval(iv); log('STOP tentativi handshake.'); }
+  }, 400);
 })();
 </script></body></html>`;
 }

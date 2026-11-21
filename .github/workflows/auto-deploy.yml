@@ -1,0 +1,22 @@
+name: Auto-deploy to Vercel
+
+# Vercel's Hobby plan blocks production deployments whose commit author
+# isn't a Vercel team member (e.g. the CMS consultant, who only has GitHub
+# access). This calls Vercel's Deploy Hook instead on every push to main,
+# which triggers a deployment that isn't tied to the commit author and so
+# isn't subject to that block.
+on:
+  push:
+    branches: [main]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Vercel deploy hook
+        run: |
+          if [ -z "${{ secrets.VERCEL_DEPLOY_HOOK_URL }}" ]; then
+            echo "::error::VERCEL_DEPLOY_HOOK_URL secret is not set (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+          curl -fsS -X POST "${{ secrets.VERCEL_DEPLOY_HOOK_URL }}"

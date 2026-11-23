@@ -394,12 +394,28 @@
                 "value": "380€"
               },
               {
-                "name": "Linfodrenaggio",
+                "name": "Massaggio decontratturante 45'",
+                "value": "50€"
+              },
+              {
+                "name": "Pacchetto 10 massaggi decontratturanti",
+                "value": "475€"
+              },
+              {
+                "name": "Linfodrenaggio Vodder 60'",
                 "value": "60€"
               },
               {
-                "name": "Coppettazione",
+                "name": "Pacchetto 10 trattamenti",
+                "value": "570€"
+              },
+              {
+                "name": "Massaggio miofasciale (gambe/schiena) 45'",
                 "value": "50€"
+              },
+              {
+                "name": "Pacchetto 10 massaggi",
+                "value": "470€"
               }
             ]
           },

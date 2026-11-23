@@ -357,7 +357,7 @@
               },
               {
                 "name": "Ciclo da 10 trattamenti",
-                "value": "420€"
+                "value": "480€"
               }
             ]
           },
@@ -371,6 +371,10 @@
               {
                 "name": "Ciclo di 10 Tecar",
                 "value": "420€"
+              },
+              {
+                "name": "Onde d'urto",
+                "value": "50€"
               }
             ]
           }
@@ -382,8 +386,12 @@
             "heading": "Trattamenti Manuali",
             "rows": [
               {
-                "name": "Massoterapia",
+                "name": "Massaggio parziale (gambe/schiena) 30'",
                 "value": "40€"
+              },
+              {
+                "name": "Pacchetto 10 massaggi",
+                "value": "380€"
               },
               {
                 "name": "Linfodrenaggio",

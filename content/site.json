@@ -373,6 +373,14 @@
                 "value": "420€"
               },
               {
+                "name": "Massaggio viso tecar 30'",
+                "value": "50€"
+              },
+              {
+                "name": "Pacchetto 5 trattamenti viso tecar",
+                "value": "235€"
+              },
+              {
                 "name": "Onde d'urto",
                 "value": "50€"
               }
@@ -416,6 +424,14 @@
               {
                 "name": "Pacchetto 10 massaggi",
                 "value": "470€"
+              },
+              {
+                "name": "Massaggio sportivo 30'",
+                "value": "40€"
+              },
+              {
+                "name": "Pacchetto 5 massaggi",
+                "value": "185€"
               }
             ]
           },
@@ -424,10 +440,10 @@
             "rows": [
               {
                 "name": "Prima visita nutrizionale",
-                "value": "120€"
+                "value": "125€"
               },
               {
-                "name": "Controlli successivi",
+                "name": "Controllo",
                 "value": "80€"
               }
             ]
@@ -457,14 +473,22 @@
             "heading": "Movimento e Postura",
             "rows": [
               {
-                "name": "Pilates Matwork",
-                "value": "19€/lez.",
+                "name": "Lezione singola 45'",
+                "value": "50€",
                 "note": "max 5 persone"
               },
               {
-                "name": "Pancafit",
-                "value": "23€/lez.",
+                "name": "10 lezioni 45'",
+                "value": "475€"
+              },
+              {
+                "name": "Lezione singola 30'",
+                "value": "40€",
                 "note": "max 5 persone"
+              },
+              {
+                "name": "10 lezioni 30'",
+                "value": "380€"
               }
             ]
           }

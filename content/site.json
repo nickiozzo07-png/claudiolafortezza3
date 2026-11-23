@@ -344,16 +344,20 @@
                 "value": "75€"
               },
               {
-                "name": "Trattamenti successivi",
+                "name": "Controllo",
                 "value": "60€"
               },
               {
-                "name": "Fisioterapia",
+                "name": "Prima visita fisioterapica",
                 "value": "60€"
               },
               {
-                "name": "Ciclo da 10 FKT",
-                "value": "480€"
+                "name": "Controllo",
+                "value": "50€"
+              },
+              {
+                "name": "Ciclo da 10 trattamenti",
+                "value": "420€"
               }
             ]
           },

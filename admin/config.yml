@@ -1,15 +1,16 @@
 # Decap CMS configuration — Studio Lafortezza.
 # The consultant edits content here; every "Save" commits straight to the
-# `main` branch, build.js regenerates index.html on the next Vercel deploy,
+# `main` branch, build.js regenerates index.html on the next Netlify deploy,
 # and the site updates automatically within ~1 minute.
+#
+# No base_url/auth_endpoint here on purpose: the site is hosted on Netlify,
+# which runs its own GitHub OAuth proxy for the "github" backend
+# (configured once in Netlify's dashboard, not in this file) — no custom
+# login code to maintain.
 backend:
   name: github
   repo: nickiozzo07-png/claudiolafortezza3
   branch: main
-  # Must be the site's own production domain (where /api/auth and
-  # /api/callback are deployed) — update if the domain changes.
-  base_url: https://www.studiolafortezza.it
-  auth_endpoint: api/auth
 
 publish_mode: simple
 media_folder: "images"

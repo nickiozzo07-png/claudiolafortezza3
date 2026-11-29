@@ -491,6 +491,16 @@
                 "value": "380€"
               }
             ]
+          },
+          {
+            "heading": "Certificato Medico non agonistico",
+            "rows": [
+              {
+                "name": "Visita medica sportiva + ECG",
+                "value": "45 €",
+                "note": "Date disponibili nel calendario."
+              }
+            ]
           }
         ]
       }

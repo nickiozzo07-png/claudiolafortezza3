@@ -159,6 +159,12 @@ collections:
                           - { label: "Prezzo (es. 70€ oppure 19€/lez.)", name: value, widget: string }
                           - { label: "Nota (opzionale, es. max 5 persone)", name: note, widget: string, required: false }
 
+          - label: "Recensioni Google"
+            name: "recensioni"
+            widget: object
+            fields:
+              - { label: "Link \"Leggi tutte le recensioni\"", name: cta_url, widget: string, hint: "Link alla scheda Google di Studio Lafortezza (da Google Maps → Condividi → Copy Link). Mai il tuo profilo personale." }
+
       - name: "booking"
         label: "Prenotazioni online"
         file: "content/booking-config.json"

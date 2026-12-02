@@ -2,6 +2,9 @@
   "brand": {
     "logo": "/images/logo.png"
   },
+  "recensioni": {
+    "cta_url": "https://maps.app.goo.gl/7n4rkH3upDDRVk1v6"
+  },
   "hero": {
     "eyebrow": "Studio Lafortezza · Centro di Medicina e Benessere",
     "title_line1": "Torna a muoverti",

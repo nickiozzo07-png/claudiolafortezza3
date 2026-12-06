@@ -3,7 +3,9 @@
     "logo": "/images/logo.png"
   },
   "recensioni": {
-    "cta_url": "https://maps.app.goo.gl/7n4rkH3upDDRVk1v6"
+    "cta_url": "https://maps.app.goo.gl/7n4rkH3upDDRVk1v6",
+    "rating": "4,9",
+    "count": "90"
   },
   "hero": {
     "eyebrow": "Studio Lafortezza · Centro di Medicina e Benessere",

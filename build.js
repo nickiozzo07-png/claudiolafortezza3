@@ -13,6 +13,12 @@ const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/site.json'), 'u
 const booking = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/booking-config.json'), 'utf8'));
 const data = { ...site, booking, booking_json: JSON.stringify(booking) };
 
+// Schema.org wants a dot decimal ("4.9"); the consultant only edits one
+// field, in the Italian comma format ("4,9") used everywhere visible.
+if (data.recensioni && typeof data.recensioni.rating === 'string') {
+  data.recensioni.rating_dot = data.recensioni.rating.replace(',', '.');
+}
+
 function escapeHtml(str) {
   return String(str)
     .replace(/&/g, '&amp;')

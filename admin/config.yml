@@ -165,6 +165,8 @@ collections:
             widget: object
             fields:
               - { label: "Link \"Leggi tutte le recensioni\"", name: cta_url, widget: string, hint: "Link alla scheda Google di Studio Lafortezza (da Google Maps → Condividi → Copy Link). Mai il tuo profilo personale." }
+              - { label: "Valutazione media (es. 4,9)", name: rating, widget: string, hint: "Usa la virgola, non il punto." }
+              - { label: "Numero recensioni (es. 90)", name: count, widget: string, hint: "Aggiorna questo numero quando cambia su Google — non si aggiorna da solo." }
 
       - name: "booking"
         label: "Prenotazioni online"

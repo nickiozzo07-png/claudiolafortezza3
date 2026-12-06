@@ -12,6 +12,7 @@ backend:
   repo: nickiozzo07-png/claudiolafortezza3
   branch: main
 
+locale: "it"
 publish_mode: simple
 media_folder: "images"
 public_folder: "/images"

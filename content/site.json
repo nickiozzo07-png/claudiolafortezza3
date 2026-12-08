@@ -2,11 +2,6 @@
   "brand": {
     "logo": "/images/logo.png"
   },
-  "recensioni": {
-    "cta_url": "https://maps.app.goo.gl/7n4rkH3upDDRVk1v6",
-    "rating": "4,9",
-    "count": "90"
-  },
   "hero": {
     "eyebrow": "Studio Lafortezza · Centro di Medicina e Benessere",
     "title_line1": "Torna a muoverti",
@@ -332,7 +327,7 @@
       "Mini corsi Pilates e Pancafit",
       "Oltre 84 recensioni verificate · 4,9★"
     ],
-    "image": "/images/chi-siamo.jpg"
+    "image": "/images/dsc_7987.jpg"
   },
   "prezzi": {
     "eyebrow": "Tariffe",
@@ -510,5 +505,10 @@
         ]
       }
     ]
+  },
+  "recensioni": {
+    "cta_url": "https://maps.app.goo.gl/7n4rkH3upDDRVk1v6",
+    "rating": "4,9",
+    "count": "90"
   }
 }

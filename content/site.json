@@ -492,11 +492,13 @@
               },
               {
                 "name": "Lezione singola corso di Pancafit",
-                "value": "23€"
+                "value": "23€",
+                "note": "max 5 persone"
               },
               {
                 "name": "Lezione singola Pilates",
-                "value": "19€"
+                "value": "19€",
+                "note": "max 5 persone"
               }
             ]
           },

@@ -169,7 +169,7 @@ h2 em{color:var(--teal);font-style:normal}
 
 /* CHI SIAMO */
 #chi-siamo{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center;padding:76px 5vw;background:var(--white)}
-.chi-img img{width:100%;border-radius:16px;box-shadow:0 10px 35px rgba(1,106,125,.1)}
+.chi-img img{width:100%;height:auto;aspect-ratio:auto;border-radius:16px;box-shadow:0 10px 35px rgba(1,106,125,.1)}
 .chi-img p{margin-top:.6rem;font-size:.78rem;color:var(--muted);text-align:center}
 .chi-content h2{margin-bottom:.8rem}
 .chi-content > p{color:var(--muted);font-size:.92rem;line-height:1.75;margin-bottom:1.4rem}
@@ -537,7 +537,7 @@ footer{padding:2.5rem 5vw;border-top:1px solid var(--border);display:flex;flex-w
 <!-- CHI SIAMO -->
 <section id="chi-siamo">
   <div class="chi-img">
-    <img src="{{{chi_siamo.image}}}" alt="Dott. Claudio Lafortezza e team Studio Lafortezza" width="1050" height="1280" loading="lazy"/>
+    <img src="{{{chi_siamo.image}}}" alt="Dott. Claudio Lafortezza e team Studio Lafortezza" loading="lazy"/>
     <p>{{chi_siamo.caption}}</p>
   </div>
   <div class="chi-content">

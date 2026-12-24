@@ -1,16 +1,16 @@
 # Decap CMS configuration — Studio Lafortezza.
 # The consultant edits content here; every "Save" commits straight to the
-# `main` branch, build.js regenerates index.html on the next Netlify deploy,
-# and the site updates automatically within ~1 minute.
+# `main` branch, GitHub Actions ricostruisce il sito (build.js) e lo
+# pubblica su GitHub Pages: niente più blocchi legati a piani a pagamento.
 #
-# No base_url/auth_endpoint here on purpose: the site is hosted on Netlify,
-# which runs its own GitHub OAuth proxy for the "github" backend
-# (configured once in Netlify's dashboard, not in this file) — no custom
-# login code to maintain.
+# base_url punta al Worker Cloudflare che gestisce il login GitHub
+# (oauth-worker/, credenziali salvate come secret, non in questo file).
 backend:
   name: github
   repo: nickiozzo07-png/claudiolafortezza3
   branch: main
+  base_url: https://studiolafortezza-decap-oauth.studiolafortezza-cms.workers.dev
+  auth_endpoint: auth
 
 locale: "it"
 publish_mode: simple

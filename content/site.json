@@ -327,7 +327,7 @@
       "Mini corsi Pilates e Pancafit",
       "Oltre 84 recensioni verificate · 4,9★"
     ],
-    "image": "/images/dsc_8005-copia.jpg"
+    "image": "/images/dsc_7985.jpg"
   },
   "prezzi": {
     "eyebrow": "Tariffe",
@@ -383,6 +383,55 @@
               {
                 "name": "Onde d'urto",
                 "value": "50€"
+              }
+            ]
+          },
+          {
+            "heading": "Ortopedia",
+            "rows": [
+              {
+                "name": "Prima visita ortopedica",
+                "value": "130€"
+              },
+              {
+                "name": "Controllo ortopedico",
+                "value": "80€"
+              },
+              {
+                "name": "Ecografia muscoloscheletrica (1° distretto)",
+                "value": "75€"
+              },
+              {
+                "name": "Ecografia muscoloscheletrica (2° distretto aggiuntivo",
+                "value": "40€"
+              },
+              {
+                "name": "Prima visita ortopedica + ecografia",
+                "value": "160€"
+              },
+              {
+                "name": "Controllo ortopedico + ecografia",
+                "value": "110€"
+              },
+              {
+                "name": "Infiltrazione cortisonica",
+                "value": "60€",
+                "note": "farmaco fornito dal paziente"
+              },
+              {
+                "note": "farmaco fornito dal paziente",
+                "name": "Infiltrazione con acido ialuronico",
+                "value": "60€"
+              },
+              {
+                "note": "farmaco fornito dal paziente",
+                "name": "Infiltrazione ecoguidata spalla, ginocchio, gomito",
+                "value": "80€"
+              },
+              {
+                "note": "farmaco fornito dal paziente",
+                "name": "Infiltrazione ecoguidata dell’anca",
+                "value": "120€"
               }
             ]
           }
